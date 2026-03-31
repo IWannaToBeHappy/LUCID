@@ -1,0 +1,166 @@
+; ModuleID = "/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/project_euler_problem_6_sol.ll"
+target triple = "unknown-unknown-unknown"
+target datalayout = ""
+%"timespec" = type {i64, i32}
+%"type_0" = type {i32, i32, i32, i32}
+%"timespec.0" = type {i64, i32}
+@"global_var_4070" = global i64 0
+@"global_var_3ff8" = global i64 0
+@"global_var_4054" = global i64 7329740646414251187
+@"global_var_405c" = global i64 -373000349454595404
+@"global_var_2004" = constant [4 x i8] c"%u\0a\00"
+@"0" = internal global i32 undef
+@"global_var_4030" = global i32 -2101257239
+@"global_var_4034" = global i32 -1281898270
+@"global_var_4040" = global i32 203348962
+@"global_var_4044" = global i32 2040913945
+@"global_var_4048" = global i32 1318704599
+@"global_var_404c" = global i32 -411399979
+@"global_var_4050" = global i32 724278378
+@"global_var_4058" = global i32 1706588232
+@"global_var_4060" = global i32 -86845912
+@"global_var_4064" = global i32 -1919379353
+@"global_var_4068" = global i32 273447136
+define i32 @"function_1030"(i8* %"format", ...)
+{
+label_3248782510532161236:
+  %"0" = call i32 (i8*, ...) @"printf"(i8* %"format")
+  ret i32 %"0"
+}
+
+define void @"function_1040"(i64* %"d")
+{
+label_3286701475004137200:
+  call void @"__cxa_finalize"(i64* %"d")
+  ret void
+}
+
+define i64 @"deregister_tm_clones"()
+{
+label_2512052936948691857:
+  ret i64 ptrtoint (i64* @global_var_4070 to i64)
+}
+
+define i64 @"register_tm_clones"()
+{
+label_8201481805271969360:
+  ret i64 0
+}
+
+define i64 @"__do_global_dtors_aux"()
+{
+label_6397626764000154006:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = load i8, i8* bitcast (i64* @global_var_4070 to i8*)
+  %"3" = icmp eq i8 %"2", 0
+  %"4" = icmp eq i1 %"3", 0
+  br i1 %"4", label %"label_8661842152382536207", label %"label_1758301771406713199"
+label_8661842152382536207:
+  %"5" = load i64, i64* @"global_var_3ff8"
+  %"6" = icmp eq i64 %"5", 0
+  br i1 %"6", label %"label_6484806243394031328", label %"label_3508309097200094536"
+label_1758301771406713199:
+  ret i64 %"1"
+label_6484806243394031328:
+  %"7" = load i64, i64* inttoptr (i64 16424 to i64*)
+  %"8" = inttoptr i64 %"7" to i64*
+  call void @"__cxa_finalize"(i64* %"8")
+  br label %"label_3508309097200094536"
+label_3508309097200094536:
+  %"9" = call i64 @"deregister_tm_clones"()
+  store i8 1, i8* bitcast (i64* @global_var_4070 to i8*)
+  ret i64 %"9"
+}
+
+define i64 @"frame_dummy"()
+{
+label_1127189514111552139:
+  %"0" = call i64 @"register_tm_clones"()
+  ret i64 %"0"
+}
+
+define i32 @"main"()
+{
+label_5486084381780300508:
+  %".reg2mem" = alloca i32, i32 1
+  %"storemerge5.reg2mem" = alloca i32, i32 1
+  %"stack_var_-56" = alloca i64, i32 1
+  %"0" = ptrtoint i64* %"stack_var_-56" to i64
+  %"1" = add i64 %"0", 18446744073709551600
+  %"2" = add i64 %"0", 18446744073709551584
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = add i64 %"0", 18446744073709551568
+  %"5" = inttoptr i64 %"4" to i32*
+  %"6" = add i64 %"0", 18446744073709551552
+  %"7" = inttoptr i64 %"6" to i32*
+  %"8" = inttoptr i64 %"1" to i32*
+  store i32 0, i32* %"8"
+  store i32 0, i32* %"3"
+  store i32 0, i32* %"5"
+  store i32 1, i32* %"7"
+  store i32 1, i32* %"storemerge5.reg2mem"
+  br label %"label_2458848986358553013"
+label_2458848986358553013:
+  %"storemerge5.reload" = load i32, i32* %"storemerge5.reg2mem"
+  %"9" = load i32, i32* @"global_var_4050"
+  %"10" = load i32, i32* bitcast (i64* @global_var_4054 to i32*)
+  %"11" = or i32 %"9", %"10"
+  %"12" = or i32 %"11", 373159357
+  %"13" = mul i32 %"12", 2229671560
+  %"14" = add i32 %"13", 1650847096
+  %"15" = icmp ult i32 %"14", 2075296170
+  store i32 %"storemerge5.reload", i32* %".reg2mem"
+  br i1 %"15", label %"label_1980560434982621370", label %"label_4779956689472771401"
+label_4779956689472771401:
+  %"16" = mul i32 %"storemerge5.reload", %"storemerge5.reload"
+  %"17" = load i32, i32* %"3"
+  %"18" = add i32 %"17", %"16"
+  store i32 %"18", i32* %"3"
+  %"19" = load i32, i32* %"7"
+  %"20" = load i32, i32* %"5"
+  %"21" = add i32 %"20", %"19"
+  store i32 %"21", i32* %"5"
+  %".pre" = load i32, i32* %"7"
+  store i32 %".pre", i32* %".reg2mem"
+  br label %"label_1980560434982621370"
+label_1980560434982621370:
+  %".reload" = load i32, i32* %".reg2mem"
+  %"22" = mul i32 %".reload", %".reload"
+  %"23" = load i32, i32* %"3"
+  %"24" = add i32 %"22", %"23"
+  store i32 %"24", i32* %"3"
+  %"25" = load i32, i32* %"7"
+  %"26" = load i32, i32* %"5"
+  %"27" = add i32 %"26", %"25"
+  store i32 %"27", i32* %"5"
+  %"28" = load i32, i32* %"7"
+  %"29" = add i32 %"28", 1
+  store i32 %"29", i32* %"7"
+  %"30" = icmp ult i32 %"29", 101
+  %"31" = icmp eq i1 %"30", 0
+  %"32" = icmp eq i1 %"31", 0
+  store i32 %"29", i32* %"storemerge5.reg2mem"
+  br label %"label_3318094576321929501"
+label_3318094576321929501:
+  %"33" = add i64 %"0", 18446744073709551536
+  %"34" = inttoptr i64 %"33" to i32*
+  %"35" = load i32, i32* %"5"
+  %"36" = mul i32 %"35", %"35"
+  %"37" = load i32, i32* %"3"
+  %"38" = sub i32 %"36", %"37"
+  store i32 %"38", i32* %"34"
+  %"39" = call i32 (i8*, ...) @"printf"(i8* getelementptr inbounds ([4 x i8], [4 x i8]* @global_var_2004, i64 0, i64 0), i32 %"38")
+  ret i32 0
+}
+
+declare i32 @"__libc_start_main"(i64 %"0", i32 %"1", i8** %"2", void ()* %"3", void ()* %"4", void ()* %"5")
+
+declare void @"__gmon_start__"()
+
+declare void @"__cxa_finalize"(i64* %"0")
+
+declare i32 @"printf"(i8* %"0", ...)
+
+declare i64 @"__asm_hlt"()
+

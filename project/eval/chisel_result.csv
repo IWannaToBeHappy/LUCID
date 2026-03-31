@@ -1,0 +1,49 @@
+file_path,origin_cyc,origin_depth,origin_tfps,obf_cyc,obf_depth,obf_tfps,optim_cyc,optim_depth,optim_tfps,chisel_cyc,chisel_depth,chisel_tfps
+/root/project/analysis/output/chisel/obfus1/simple-hash-functions/fnvhash-000.ll,3,2,2,8,6,32*3**omega + 8,3,11,2,3,2,2
+/root/project/analysis/output/chisel/obfus1/simple-hash-functions/sdbmhash-000.ll,3,2,2,3,2,2,2,1,1,3,2,2
+/root/project/analysis/output/chisel/obfus1/simple-hash-functions/nohash-001.ll,1,0,1,1,0,1,1,0,1,1,0,1
+/root/project/analysis/output/chisel/obfus1/simple-hash-functions/djbhash-001.ll,3,2,2,8,6,32*3**omega + 8,5,6,4*2**omega + 1,3,2,2
+/root/project/analysis/output/chisel/obfus1/simple-hash-functions/djbhash-000.ll,3,2,2,3,2,2,3,2,3,3,2,2
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/reverse-000.ll,3,2,2,8,6,3*3**omega + 4,5,7,4,3,2,2
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/pyramid-001.ll,5,3,2*3**omega + 1,3,4,1,1,4,1,5,3,2*3**omega + 1
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/fib-000.ll,3,2,2,5,6,2,2,3,0,3,2,2
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/quicksort-001.ll,6,7,2*4**omega + 1,11,10,6*6**omega + 1,8,10,4*4**omega + 1,2,2,1
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/binarymult-001.ll,4,2,2*2**omega + 1,3,4,1,2,4,2,4,2,2*2**omega + 1
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/random-000.ll,3,2,2,8,6,32*3**omega + 8,4,6,4,3,2,2
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/floyd-000.ll,5,3,2*3**omega + 1,1,0,1,1,0,1,5,3,2*3**omega + 1
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/perfect-000.ll,3,2,2,4,6,1,2,6,1,3,2,2
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/multtable-001.ll,2,2,1,2,2,1,1,2,1,1,0,1
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/prime-000.ll,4,2,3,3,4,1,2,4,1,4,2,3
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/fib-001.ll,3,2,2,5,6,2,3,6,2,3,2,2
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/lcm-001.ll,3,3,2**omega,3,3,2**omega,3,3,2**omega,5,4,4
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/factorialrec-001.ll,2,1,2,2,1,2,2,1,2,2,1,2
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/binarymult-000.ll,4,2,2*2**omega + 1,3,4,1,1,4,1,4,2,2*2**omega + 1
+/root/project/analysis/output/chisel/obfus1/basic-algorithms/palindrome-000.ll,3,1,2,6,6,4,4,6,3,3,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-1-1-gtsum127-1-0-1-001.ll,2,1,2,1,0,1,1,0,1,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-4-2-0-0-dc-2-2-0-001.ll,4,4,2**omega + 1,20,9,486*9**omega + 27,18,9,98*9**omega + 7,4,4,2**omega + 1
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-4-2-0-0-dc-2-1-1-001.ll,5,3,2*3**omega + 1,1,0,1,1,0,1,5,3,2*3**omega + 1
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-1-0-dc-1-0-1-000.ll,3,2,3,4,2,3,4,2,3,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-2-2-1-eq127-0-0-0-000.ll,3,2,3,3,2,3,3,2,3,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-2-1-gt127-0-0-0-001.ll,3,2,3,3,2,3,3,2,3,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-2-2-gt85_lt170-0-0-0-001.ll,3,2,3,3,2,3,2,2,2,3,2,3
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-2-0-0-dc-2-0-2-000.ll,2,1,2,1,0,1,1,0,1,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-4-1-1-0-dc-1-1-0-000.ll,2,1,2,4,2,3,3,3,2,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-4-1-0-0-dc-2-1-1-000.ll,4,2,4,4,2,4,3,2,2,4,2,4
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-0-0-dc-2-0-1-001.ll,2,1,2,3,1,2,3,1,2,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-0-0-dc-2-0-2-001.ll,2,1,2,4,3,2,4,3,2,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-2-2-gt127_gt63_dep-0-0-0-000.ll,3,2,4,3,2,4,3,3,3,3,2,3
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-4-1-1-1-gt127-1-1-0-001.ll,2,1,2,3,1,2,3,1,2,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-2-1-eq127-0-0-0-001.ll,3,2,3,3,2,3,3,2,3,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-2-2-2-gt63_eq127-0-0-0-000.ll,3,2,3,3,2,3,2,2,2,3,2,3
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-2-2-1-gt127-0-0-0-000.ll,3,2,3,3,2,3,3,2,3,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-4-1-0-0-dc-1-1-0-001.ll,2,1,2,11,4,54,7,4,5,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-2-2-1-eq127-0-0-0-001.ll,3,2,3,3,2,3,3,2,3,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-1-0-dc-0-0-0-001.ll,2,1,2,2,1,2,2,1,2,1,0,1
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-2-1-0-dc-1-0-1-001.ll,4,4,3,16,6,94,16,11,19,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-1-1-eq127-0-0-0-000.ll,2,1,2,2,1,2,2,1,2,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-0-0-dc-1-0-0-001.ll,1,0,1,1,0,1,1,0,1,1,0,1
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-2-2-gt127_eq63_dep-0-0-0-000.ll,3,2,4,3,2,4,3,3,3,1,0,1
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-2-1-1-eqsum127_dep-1-0-1-000.ll,3,2,2,5,3,4*3**omega + 1,4,4,2*2**omega + 1,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/16b-1-2-0-0-dc-2-1-1-000.ll,5,3,2*3**omega + 1,1,0,1,1,0,1,1,0,1
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-1-0-dc-1-0-1-001.ll,3,2,3,1,0,1,1,0,1,2,1,2
+/root/project/analysis/output/chisel/obfus1/small-programs/1b-1-1-1-1-eqsum127-1-0-1-001.ll,2,1,2,3,1,2,3,1,2,2,1,2

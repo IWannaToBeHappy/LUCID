@@ -1,0 +1,222 @@
+请分析给定的IR中间表示代码，确定指定基本块（Basic Block）的所有可能实际后继块（Successors），并建立其与触发该跳转的前缀执行路径条件之间的映射关系。需结合数据流分析跳转指令的操作数和历史路径约束。
+分析要求：
+1.识别基本块末尾的跳转指令类型（条件跳转/直接跳转）。
+2.提取跳转指令依赖的判定条件或数据流变量。
+3.逆向推导触发各后继块的前置路径条件（如寄存器值、内存状态、全局变量等）。
+4.根据前置路径条件生成完备的前置基本块序列集。
+输出格式：
+```json
+[
+{"前缀条件序列":[某基本块标签,某基本块标签],"后继分支":[某基本块标签，某基本块标签]},
+{"前缀条件序列":[某基本块标签,某基本块标签],"后继分支":[某基本块标签，某基本块标签]}
+]
+```
+请严格遵循以下规则:
+1.列表中的'前缀条件序列'由一组'前缀条件'组成，'前缀条件'是一个'基本块标签'，表示路径上包含该基本块，'前缀条件序列'指代的基本块之间可以在某一实际执行路径上不相邻，但是他们在执行路径上最后一次出现的顺序应严格与列表顺序一致。
+2.对于不会影响跳转条件的基本块，无需将其放置在前缀条件序列中。若任意前缀都会导致一致的后继分支，保留前缀条件序列为[]空列表。
+3.对于'前缀条件序列'上同一变量的多次赋值，仅考虑最新赋值语句。
+4.列表中的'后继分支'必须严格来自当前基本块末尾的分支指令（如switch/br）的直接跳转目标。即使目标基本块内部存在新的条件分支，只要当前路径历史中尚未执行到该目标块的分支判断，就不得提前预测其内部路径。
+5.若某一'前缀条件序列'存在未明确的条件取值,需为所有可能的条件取值生成对应的'后继分支'。除非'前缀条件序列'明确包含条件取值证据（如已出现分支目标），否则不得排除任何理论上可行的路径。
+6.回答格式严格遵循json格式，属性名使用双引号包围,json内容使用```json```代码块包裹。
+IR代码:
+define i32 @"minimumDeletions"(i8* %"s")
+{
+dec_label_pc_1140:
+  %"0" = alloca i64, i32 1
+  %"stack_var_-48.1.reg2mem" = alloca i32, i32 1
+  %"stack_var_-44.1.reg2mem" = alloca i32, i32 1
+  %"newAStateValue_-32.1.reg2mem" = alloca i32, i32 1
+  %"stack_var_-40.1.reg2mem" = alloca i32, i32 1
+  %"bStateValue_-28.1.reg2mem" = alloca i32, i32 1
+  %"aStateValue_-24.1.reg2mem" = alloca i32, i32 1
+  %"stack_var_-52.1.reg2mem" = alloca i32, i32 1
+  %"stack_var_-48.0.reg2mem" = alloca i32, i32 1
+  %"stack_var_-44.0.reg2mem" = alloca i32, i32 1
+  %"newAStateValue_-32.0.reg2mem" = alloca i32, i32 1
+  %"stack_var_-40.0.reg2mem" = alloca i32, i32 1
+  %"bStateValue_-28.0.reg2mem" = alloca i32, i32 1
+  %"aStateValue_-24.0.reg2mem" = alloca i32, i32 1
+  %"stack_var_-52.0.reg2mem" = alloca i32, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = ptrtoint i8* %"s" to i64
+  %"3" = call i32 @"strlen"(i8* %"s")
+  %"4" = trunc i64 %"1" to i8
+  %"5" = icmp eq i8 %"4", 98
+  %"6" = zext i1 %"5" to i32
+  %"sext" = mul i64 %"2", 4294967296
+  %"7" = ashr i64 %"sext", 32
+  store i32 629847796, i32* %"stack_var_-52.0.reg2mem"
+  store i32 %"6", i32* %"aStateValue_-24.0.reg2mem"
+  store i32 0, i32* %"bStateValue_-28.0.reg2mem"
+  store i32 1, i32* %"stack_var_-40.0.reg2mem"
+  br label %"dec_label_pc_118a"
+dec_label_pc_118a:
+  %"stack_var_-48.0.reload" = load i32, i32* %"stack_var_-48.0.reg2mem"
+  %"stack_var_-44.0.reload" = load i32, i32* %"stack_var_-44.0.reg2mem"
+  %"newAStateValue_-32.0.reload" = load i32, i32* %"newAStateValue_-32.0.reg2mem"
+  %"stack_var_-40.0.reload" = load i32, i32* %"stack_var_-40.0.reg2mem"
+  %"bStateValue_-28.0.reload" = load i32, i32* %"bStateValue_-28.0.reg2mem"
+  %"aStateValue_-24.0.reload" = load i32, i32* %"aStateValue_-24.0.reg2mem"
+  %"stack_var_-52.0.reload" = load i32, i32* %"stack_var_-52.0.reg2mem"
+  store i32 %"stack_var_-52.0.reload", i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  switch i32 %"stack_var_-52.0.reload", label %"dec_label_pc_139f" [
+    i32 2291120892, label %"dec_label_pc_1381" 
+    i32 2666543306, label %"dec_label_pc_134e" 
+    i32 3586880591, label %"dec_label_pc_1336" 
+    i32 4091651893, label %"dec_label_pc_136c" 
+    i32 4215573036, label %"dec_label_pc_12e6" 
+    i32 306583185, label %"dec_label_pc_1315" 
+    i32 385134023, label %"dec_label_pc_126e" 
+    i32 629847796, label %"dec_label_pc_1250" 
+    i32 1000738685, label %"dec_label_pc_1396" 
+    i32 1201503192, label %"dec_label_pc_12d1"]
+dec_label_pc_1250:
+  %"8" = sub i32 %"stack_var_-40.0.reload", %"3"
+  %"9" = xor i32 %"stack_var_-40.0.reload", %"3"
+  %"10" = xor i32 %"8", %"stack_var_-40.0.reload"
+  %"11" = and i32 %"10", %"9"
+  %"12" = icmp slt i32 %"11", 0
+  %"13" = icmp slt i32 %"8", 0
+  %"14" = icmp eq i1 %"13", %"12"
+  %"15" = select  i1 %"14", i32 2666543306, i32 385134023
+  store i32 %"15", i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_126e:
+  %"16" = sext i32 %"stack_var_-40.0.reload" to i64
+  %"17" = add i64 %"7", %"16"
+  %"18" = inttoptr i64 %"17" to i8*
+  %"19" = load i8, i8* %"18"
+  %"20" = icmp eq i8 %"19", 98
+  %"21" = zext i1 %"20" to i32
+  %"22" = add i32 %"aStateValue_-24.0.reload", %"21"
+  %"23" = icmp eq i8 %"19", 97
+  %"24" = zext i1 %"23" to i32
+  %"25" = add i32 %"bStateValue_-28.0.reload", %"24"
+  %"26" = sub i32 %"aStateValue_-24.0.reload", %"25"
+  %"27" = xor i32 %"25", %"aStateValue_-24.0.reload"
+  %"28" = xor i32 %"26", %"aStateValue_-24.0.reload"
+  %"29" = and i32 %"28", %"27"
+  %"30" = icmp slt i32 %"29", 0
+  %"31" = icmp slt i32 %"26", 0
+  %"32" = icmp eq i1 %"31", %"30"
+  %"33" = select  i1 %"32", i32 4215573036, i32 1201503192
+  store i32 %"33", i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"22", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_12d1:
+  store i32 306583185, i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_12e6:
+  %"34" = sext i32 %"stack_var_-40.0.reload" to i64
+  %"35" = add i64 %"7", %"34"
+  %"36" = inttoptr i64 %"35" to i8*
+  %"37" = load i8, i8* %"36"
+  %"38" = icmp eq i8 %"37", 97
+  %"39" = zext i1 %"38" to i32
+  %"40" = add i32 %"bStateValue_-28.0.reload", %"39"
+  store i32 306583185, i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"40", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_1315:
+  store i32 3586880591, i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_1336:
+  %"41" = add i32 %"stack_var_-40.0.reload", 1
+  store i32 629847796, i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"41", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_134e:
+  %"42" = sub i32 %"aStateValue_-24.0.reload", %"bStateValue_-28.0.reload"
+  %"43" = xor i32 %"bStateValue_-28.0.reload", %"aStateValue_-24.0.reload"
+  %"44" = xor i32 %"42", %"aStateValue_-24.0.reload"
+  %"45" = and i32 %"44", %"43"
+  %"46" = icmp slt i32 %"45", 0
+  %"47" = icmp slt i32 %"42", 0
+  %"48" = icmp eq i1 %"47", %"46"
+  %"49" = select  i1 %"48", i32 2291120892, i32 4091651893
+  store i32 %"49", i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"stack_var_-48.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_136c:
+  store i32 1000738685, i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_1381:
+  store i32 1000738685, i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"aStateValue_-24.0.reload", i32* %"aStateValue_-24.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"bStateValue_-28.1.reg2mem"
+  store i32 %"stack_var_-40.0.reload", i32* %"stack_var_-40.1.reg2mem"
+  store i32 %"newAStateValue_-32.0.reload", i32* %"newAStateValue_-32.1.reg2mem"
+  store i32 %"stack_var_-44.0.reload", i32* %"stack_var_-44.1.reg2mem"
+  store i32 %"bStateValue_-28.0.reload", i32* %"stack_var_-48.1.reg2mem"
+  br label %"dec_label_pc_139f"
+dec_label_pc_1396:
+  ret i32 %"stack_var_-48.0.reload"
+dec_label_pc_139f:
+  %"stack_var_-48.1.reload" = load i32, i32* %"stack_var_-48.1.reg2mem"
+  %"stack_var_-44.1.reload" = load i32, i32* %"stack_var_-44.1.reg2mem"
+  %"newAStateValue_-32.1.reload" = load i32, i32* %"newAStateValue_-32.1.reg2mem"
+  %"stack_var_-40.1.reload" = load i32, i32* %"stack_var_-40.1.reg2mem"
+  %"bStateValue_-28.1.reload" = load i32, i32* %"bStateValue_-28.1.reg2mem"
+  %"aStateValue_-24.1.reload" = load i32, i32* %"aStateValue_-24.1.reg2mem"
+  %"stack_var_-52.1.reload" = load i32, i32* %"stack_var_-52.1.reg2mem"
+  store i32 %"stack_var_-52.1.reload", i32* %"stack_var_-52.0.reg2mem"
+  store i32 %"aStateValue_-24.1.reload", i32* %"aStateValue_-24.0.reg2mem"
+  store i32 %"bStateValue_-28.1.reload", i32* %"bStateValue_-28.0.reg2mem"
+  store i32 %"stack_var_-40.1.reload", i32* %"stack_var_-40.0.reg2mem"
+  store i32 %"newAStateValue_-32.1.reload", i32* %"newAStateValue_-32.0.reg2mem"
+  store i32 %"stack_var_-44.1.reload", i32* %"stack_var_-44.0.reg2mem"
+  store i32 %"stack_var_-48.1.reload", i32* %"stack_var_-48.0.reg2mem"
+  br label %"dec_label_pc_118a"
+}
+
+需要分析的指定基本块：dec_label_pc_118a

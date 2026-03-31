@@ -1,0 +1,573 @@
+; ModuleID = "/root/project/baseline/llm/output/deepseek/TheAlgorithms/hiraiki_indibranbcf/leetcode_src_136.ll"
+target triple = "unknown-unknown-unknown"
+target datalayout = ""
+%"timespec" = type {i64, i32}
+%"type_0" = type {i32, i32, i32, i32}
+%"timespec.0" = type {i64, i32}
+%"_IO_FILE" = type {i32}
+%"_IO_FILE.1" = type {i32}
+@"global_var_41c8" = global i64 0
+@"global_var_3ff8" = global i64 0
+@"global_var_4118" = global i64 4703
+@"global_var_4128" = global i64 4703
+@"global_var_4080" = global i64 4930
+@"global_var_4138" = global i64 5112
+@"global_var_4148" = global i64 5239
+@"global_var_4158" = global i64 4809
+@"global_var_4168" = global i64 5206
+@"global_var_4178" = global i64 5206
+@"global_var_4188" = global i64 5349
+@"global_var_4198" = global i64 4876
+@"global_var_41a8" = global i64 5675
+@"global_var_41b8" = global i64 5762
+@"0" = internal global i32 undef
+@"global_var_4030" = global i32 1405052793
+@"global_var_4034" = global i32 -326492870
+@"global_var_4060" = global i32 -408423685
+@"global_var_4064" = global i32 -1759189388
+@"global_var_4038" = global i32 -1987520774
+@"global_var_403c" = global i32 -327225026
+@"global_var_4040" = global i32 -1402563160
+@"global_var_4044" = global i32 1702693586
+@"global_var_4048" = global i32 -2132245245
+@"global_var_404c" = global i32 -1818481864
+@"global_var_4050" = global i32 2084575036
+@"global_var_4054" = global i32 258266788
+@"global_var_4070" = global i32 -856069573
+@"global_var_4074" = global i32 818569101
+@"global_var_4078" = global i32 2129356748
+@"global_var_407c" = global i32 -1902286879
+define void @"function_1030"(i64* %"d")
+{
+dec_label_pc_1030:
+  call void @"__cxa_finalize"(i64* %"d")
+  ret void
+}
+
+define i64 @"deregister_tm_clones"()
+{
+dec_label_pc_1070:
+  ret i64 ptrtoint (i64* @global_var_41c8 to i64)
+}
+
+define i64 @"register_tm_clones"()
+{
+dec_label_pc_10a0:
+  ret i64 0
+}
+
+define i64 @"__do_global_dtors_aux"()
+{
+dec_label_pc_10e0:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = load i8, i8* bitcast (i64* @global_var_41c8 to i8*)
+  %"3" = icmp eq i8 %"2", 0
+  %"4" = icmp eq i1 %"3", 0
+  br i1 %"4", label %"dec_label_pc_10ed", label %"dec_label_pc_1118"
+dec_label_pc_10ed:
+  %"5" = load i64, i64* @"global_var_3ff8"
+  %"6" = icmp eq i64 %"5", 0
+  br i1 %"6", label %"dec_label_pc_10fb", label %"dec_label_pc_1107"
+dec_label_pc_10fb:
+  %"7" = load i64, i64* inttoptr (i64 16424 to i64*)
+  %"8" = inttoptr i64 %"7" to i64*
+  call void @"__cxa_finalize"(i64* %"8")
+  br label %"dec_label_pc_1107"
+dec_label_pc_1107:
+  %"9" = call i64 @"deregister_tm_clones"()
+  store i8 1, i8* bitcast (i64* @global_var_41c8 to i8*)
+  ret i64 %"9"
+dec_label_pc_1118:
+  ret i64 %"1"
+}
+
+define i64 @"frame_dummy"()
+{
+dec_label_pc_1120:
+  %"0" = call i64 @"register_tm_clones"()
+  ret i64 %"0"
+}
+
+define i32 @"singleNumber"(i32* %"nums", i32 %"numsSize") {
+entry:
+  %result = load i32, i32* @"global_var_4030"
+  ret i32 %result
+}
+
+define i64 @"function_125f"()
+{
+dec_label_pc_125f:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551412
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = sext i32 %"4" to i64
+  %"6" = add i64 %"1", 18446744073709551416
+  %"7" = inttoptr i64 %"6" to i64*
+  %"8" = load i64, i64* %"7"
+  %"9" = mul i64 %"5", 8
+  %"10" = add i64 %"9", %"8"
+  %"11" = inttoptr i64 %"10" to i64*
+  %"12" = load i64, i64* %"11"
+  ret i64 %"12"
+}
+
+define i64 @"function_12c9"()
+{
+dec_label_pc_12c9:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = load i32, i32* @"global_var_4060"
+  %"3" = load i32, i32* @"global_var_4064"
+  %"4" = and i32 %"3", %"2"
+  %"5" = or i32 %"4", 3324200359
+  %"6" = mul i32 %"5", 4262451073
+  %"7" = add i32 %"6", 3565409916
+  %"8" = icmp ult i32 %"7", 1648255424
+  %"9" = icmp eq i1 %"8", 0
+  %"10" = zext i1 %"9" to i32
+  %"11" = add i64 %"1", 18446744073709551444
+  %"12" = inttoptr i64 %"11" to i32*
+  store i32 %"10", i32* %"12"
+  %"13" = add i64 %"1", 18446744073709551448
+  %"14" = inttoptr i64 %"13" to i64*
+  %"15" = load i64, i64* %"14"
+  %"16" = zext i1 %"9" to i64
+  %"17" = mul i64 %"16", 8
+  %"18" = add i64 %"17", %"15"
+  %"19" = inttoptr i64 %"18" to i64*
+  %"20" = load i64, i64* %"19"
+  ret i64 %"20"
+}
+
+define i64 @"function_130c"()
+{
+dec_label_pc_130c:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551348
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = zext i32 %"4" to i64
+  ret i64 %"5"
+}
+
+define i64 @"function_1317"()
+{
+dec_label_pc_1317:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551336
+  %"3" = inttoptr i64 %"2" to i64*
+  %"4" = load i64, i64* %"3"
+  %"5" = inttoptr i64 %"4" to i32*
+  %"6" = load i32, i32* %"5"
+  %"7" = add i32 %"6", 1
+  store i32 %"7", i32* %"5"
+  %"8" = add i64 %"1", 18446744073709551476
+  %"9" = inttoptr i64 %"8" to i32*
+  store i32 1, i32* %"9"
+  %"10" = add i64 %"1", 18446744073709551480
+  %"11" = inttoptr i64 %"10" to i64*
+  %"12" = load i64, i64* %"11"
+  %"13" = add i64 %"12", 8
+  %"14" = inttoptr i64 %"13" to i64*
+  %"15" = load i64, i64* %"14"
+  ret i64 %"15"
+}
+
+define i64 @"function_1342"(i64 %"arg1", i64 %"arg2", i64 %"arg3")
+{
+dec_label_pc_1342:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"stack_var_-64" = alloca i64, i32 1
+  %"stack_var_-48" = alloca i64, i32 1
+  %"stack_var_-32" = alloca i64, i32 1
+  %"stack_var_-16" = alloca i64, i32 1
+  %"2" = add i64 %"1", 18446744073709551360
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = add i64 %"1", 18446744073709551352
+  %"6" = inttoptr i64 %"5" to i64*
+  %"7" = load i64, i64* %"6"
+  %"8" = load i32, i32* @"global_var_4038"
+  %"9" = load i32, i32* @"global_var_403c"
+  %"10" = udiv i32 %"8", %"9"
+  %"11" = and i32 %"10", 3580754033
+  %"12" = add i32 %"11", 2523531959
+  %"13" = icmp ult i32 %"12", 3485974278
+  %"14" = add i64 %"1", 18446744073709551312
+  %"15" = inttoptr i64 %"14" to i64*
+  %"16" = ptrtoint i64* %"stack_var_-16" to i64
+  store i64 %"16", i64* %"15"
+  %"17" = add i64 %"1", 18446744073709551320
+  %"18" = inttoptr i64 %"17" to i64*
+  %"19" = ptrtoint i64* %"stack_var_-32" to i64
+  store i64 %"19", i64* %"18"
+  %"20" = add i64 %"1", 18446744073709551336
+  %"21" = inttoptr i64 %"20" to i64*
+  %"22" = ptrtoint i64* %"stack_var_-48" to i64
+  store i64 %"22", i64* %"21"
+  %"23" = add i64 %"1", 18446744073709551328
+  %"24" = inttoptr i64 %"23" to i64*
+  %"25" = ptrtoint i64* %"stack_var_-64" to i64
+  store i64 %"25", i64* %"24"
+  store i64 %"7", i64* %"stack_var_-16"
+  %"26" = sext i32 %"4" to i64
+  store i64 %"26", i64* %"stack_var_-32"
+  store i64 0, i64* %"stack_var_-64"
+  store i64 0, i64* %"stack_var_-48"
+  %"27" = zext i1 %"13" to i32
+  %"28" = add i64 %"1", 18446744073709551588
+  %"29" = inttoptr i64 %"28" to i32*
+  store i32 %"27", i32* %"29"
+  %"30" = add i64 %"1", 18446744073709551592
+  %"31" = inttoptr i64 %"30" to i64*
+  %"32" = load i64, i64* %"31"
+  %"33" = zext i1 %"13" to i64
+  %"34" = mul i64 %"33", 8
+  %"35" = add i64 %"32", %"34"
+  %"36" = inttoptr i64 %"35" to i64*
+  %"37" = load i64, i64* %"36"
+  ret i64 %"37"
+}
+
+define i64 @"function_13ea"()
+{
+dec_label_pc_13ea:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551572
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = sext i32 %"4" to i64
+  %"6" = add i64 %"1", 18446744073709551576
+  %"7" = inttoptr i64 %"6" to i64*
+  %"8" = load i64, i64* %"7"
+  %"9" = mul i64 %"5", 8
+  %"10" = add i64 %"9", %"8"
+  %"11" = inttoptr i64 %"10" to i64*
+  %"12" = load i64, i64* %"11"
+  ret i64 %"12"
+}
+
+define i64 @"function_13f8"()
+{
+dec_label_pc_13f8:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551396
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = sext i32 %"4" to i64
+  %"6" = add i64 %"1", 18446744073709551400
+  %"7" = inttoptr i64 %"6" to i64*
+  %"8" = load i64, i64* %"7"
+  %"9" = mul i64 %"5", 8
+  %"10" = add i64 %"9", %"8"
+  %"11" = inttoptr i64 %"10" to i64*
+  %"12" = load i64, i64* %"11"
+  ret i64 %"12"
+}
+
+define i64 @"function_140c"()
+{
+dec_label_pc_140c:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551556
+  %"3" = inttoptr i64 %"2" to i32*
+  store i32 1, i32* %"3"
+  %"4" = add i64 %"1", 18446744073709551560
+  %"5" = inttoptr i64 %"4" to i64*
+  %"6" = load i64, i64* %"5"
+  %"7" = add i64 %"6", 8
+  %"8" = inttoptr i64 %"7" to i64*
+  %"9" = load i64, i64* %"8"
+  ret i64 %"9"
+}
+
+define i64 @"function_1456"()
+{
+dec_label_pc_1456:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551336
+  %"3" = inttoptr i64 %"2" to i64*
+  %"4" = load i64, i64* %"3"
+  %"5" = inttoptr i64 %"4" to i32*
+  %"6" = load i32, i32* %"5"
+  %"7" = add i32 %"6", 1
+  store i32 %"7", i32* %"5"
+  %"8" = add i64 %"1", 18446744073709551380
+  %"9" = inttoptr i64 %"8" to i32*
+  %"10" = load i32, i32* %"9"
+  %"11" = sext i32 %"10" to i64
+  %"12" = add i64 %"1", 18446744073709551384
+  %"13" = inttoptr i64 %"12" to i64*
+  %"14" = load i64, i64* %"13"
+  %"15" = mul i64 %"11", 8
+  %"16" = add i64 %"15", %"14"
+  %"17" = inttoptr i64 %"16" to i64*
+  %"18" = load i64, i64* %"17"
+  ret i64 %"18"
+}
+
+define i64 @"function_1477"()
+{
+dec_label_pc_1477:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551311
+  %"3" = inttoptr i64 %"2" to i8*
+  %"4" = load i8, i8* %"3"
+  %"5" = urem i8 %"4", 2
+  %"6" = zext i8 %"5" to i32
+  %"7" = add i64 %"1", 18446744073709551524
+  %"8" = inttoptr i64 %"7" to i32*
+  store i32 %"6", i32* %"8"
+  %"9" = add i64 %"1", 18446744073709551528
+  %"10" = inttoptr i64 %"9" to i64*
+  %"11" = load i64, i64* %"10"
+  %"12" = mul i8 %"5", 8
+  %"13" = zext i8 %"12" to i64
+  %"14" = add i64 %"11", %"13"
+  %"15" = inttoptr i64 %"14" to i64*
+  %"16" = load i64, i64* %"15"
+  ret i64 %"16"
+}
+
+define i64 @"function_1494"()
+{
+dec_label_pc_1494:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551320
+  %"3" = inttoptr i64 %"2" to i64*
+  %"4" = load i64, i64* %"3"
+  %"5" = add i64 %"1", 18446744073709551336
+  %"6" = inttoptr i64 %"5" to i64*
+  %"7" = load i64, i64* %"6"
+  %"8" = load i32, i32* @"global_var_4048"
+  %"9" = load i32, i32* @"global_var_404c"
+  %"10" = xor i32 %"9", %"8"
+  %"11" = and i32 %"10", 2300870976
+  %"12" = xor i32 %"11", 1847972128
+  %"13" = icmp ult i32 %"12", 3804574760
+  %"14" = icmp eq i1 %"13", 0
+  %"15" = inttoptr i64 %"7" to i32*
+  %"16" = load i32, i32* %"15"
+  %"17" = inttoptr i64 %"4" to i32*
+  %"18" = load i32, i32* %"17"
+  %"19" = sub i32 %"16", %"18"
+  %"20" = xor i32 %"18", %"16"
+  %"21" = xor i32 %"19", %"16"
+  %"22" = and i32 %"21", %"20"
+  %"23" = icmp slt i32 %"22", 0
+  %"24" = icmp slt i32 %"19", 0
+  %"25" = icmp ne i1 %"24", %"23"
+  %"26" = zext i1 %"25" to i8
+  %"27" = add i64 %"1", 18446744073709551311
+  %"28" = inttoptr i64 %"27" to i8*
+  store i8 %"26", i8* %"28"
+  %"29" = zext i1 %"14" to i32
+  %"30" = add i64 %"1", 18446744073709551540
+  %"31" = inttoptr i64 %"30" to i32*
+  store i32 %"29", i32* %"31"
+  %"32" = add i64 %"1", 18446744073709551544
+  %"33" = inttoptr i64 %"32" to i64*
+  %"34" = load i64, i64* %"33"
+  %"35" = zext i1 %"14" to i64
+  %"36" = mul i64 %"35", 8
+  %"37" = add i64 %"36", %"34"
+  %"38" = inttoptr i64 %"37" to i64*
+  %"39" = load i64, i64* %"38"
+  ret i64 %"39"
+}
+
+define i64 @"function_14e5"()
+{
+dec_label_pc_14e5:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551328
+  %"3" = inttoptr i64 %"2" to i64*
+  %"4" = load i64, i64* %"3"
+  %"5" = inttoptr i64 %"4" to i32*
+  %"6" = load i32, i32* %"5"
+  %"7" = add i64 %"1", 18446744073709551348
+  %"8" = inttoptr i64 %"7" to i32*
+  store i32 %"6", i32* %"8"
+  %"9" = add i64 %"1", 18446744073709551428
+  %"10" = inttoptr i64 %"9" to i32*
+  store i32 0, i32* %"10"
+  %"11" = add i64 %"1", 18446744073709551432
+  %"12" = inttoptr i64 %"11" to i64*
+  %"13" = load i64, i64* %"12"
+  %"14" = inttoptr i64 %"13" to i64*
+  %"15" = load i64, i64* %"14"
+  ret i64 %"15"
+}
+
+define i64 @"function_1512"()
+{
+dec_label_pc_1512:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551492
+  %"3" = inttoptr i64 %"2" to i32*
+  store i32 1, i32* %"3"
+  %"4" = add i64 %"1", 18446744073709551496
+  %"5" = inttoptr i64 %"4" to i64*
+  %"6" = load i64, i64* %"5"
+  %"7" = add i64 %"6", 8
+  %"8" = inttoptr i64 %"7" to i64*
+  %"9" = load i64, i64* %"8"
+  ret i64 %"9"
+}
+
+define i64 @"function_155c"()
+{
+dec_label_pc_155c:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551364
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = sext i32 %"4" to i64
+  %"6" = add i64 %"1", 18446744073709551368
+  %"7" = inttoptr i64 %"6" to i64*
+  %"8" = load i64, i64* %"7"
+  %"9" = mul i64 %"5", 8
+  %"10" = add i64 %"9", %"8"
+  %"11" = inttoptr i64 %"10" to i64*
+  %"12" = load i64, i64* %"11"
+  ret i64 %"12"
+}
+
+define i64 @"function_1570"()
+{
+dec_label_pc_1570:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551460
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = sext i32 %"4" to i64
+  %"6" = add i64 %"1", 18446744073709551464
+  %"7" = inttoptr i64 %"6" to i64*
+  %"8" = load i64, i64* %"7"
+  %"9" = mul i64 %"5", 8
+  %"10" = add i64 %"9", %"8"
+  %"11" = inttoptr i64 %"10" to i64*
+  %"12" = load i64, i64* %"11"
+  ret i64 %"12"
+}
+
+define i64 @"function_1584"()
+{
+dec_label_pc_1584:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551328
+  %"3" = inttoptr i64 %"2" to i64*
+  %"4" = load i64, i64* %"3"
+  %"5" = add i64 %"1", 18446744073709551336
+  %"6" = inttoptr i64 %"5" to i64*
+  %"7" = load i64, i64* %"6"
+  %"8" = add i64 %"1", 18446744073709551312
+  %"9" = inttoptr i64 %"8" to i64*
+  %"10" = load i64, i64* %"9"
+  %"11" = inttoptr i64 %"4" to i32*
+  %"12" = load i32, i32* %"11"
+  %"13" = inttoptr i64 %"10" to i64*
+  %"14" = load i64, i64* %"13"
+  %"15" = inttoptr i64 %"7" to i32*
+  %"16" = load i32, i32* %"15"
+  %"17" = sext i32 %"16" to i64
+  %"18" = mul i64 %"17", 4
+  %"19" = add i64 %"18", %"14"
+  %"20" = inttoptr i64 %"19" to i32*
+  %"21" = load i32, i32* %"20"
+  %"22" = xor i32 %"21", %"12"
+  store i32 %"22", i32* %"11"
+  %"23" = add i64 %"1", 18446744073709551508
+  %"24" = inttoptr i64 %"23" to i32*
+  %"25" = load i32, i32* %"24"
+  %"26" = sext i32 %"25" to i64
+  %"27" = add i64 %"1", 18446744073709551512
+  %"28" = inttoptr i64 %"27" to i64*
+  %"29" = load i64, i64* %"28"
+  %"30" = mul i64 %"26", 8
+  %"31" = add i64 %"30", %"29"
+  %"32" = inttoptr i64 %"31" to i64*
+  %"33" = load i64, i64* %"32"
+  ret i64 %"33"
+}
+
+define i32 @"main"()
+{
+entry:
+  ; Load the value from global variable at address 0x41a8
+  %global_value = load i64, i64* @"global_var_41a8"
+  
+  ; Truncate the 64-bit value to 32-bit
+  %return_value = trunc i64 %global_value to i32
+  
+  ; Return the truncated value
+  ret i32 %return_value
+}
+
+define i64 @"function_162b"(i64 %"arg1", i64 %"arg2", i64 %"arg3")
+{
+dec_label_pc_162b:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551588
+  %"3" = inttoptr i64 %"2" to i32*
+  store i32 1, i32* %"3"
+  %"4" = add i64 %"1", 18446744073709551592
+  %"5" = inttoptr i64 %"4" to i64*
+  %"6" = load i64, i64* %"5"
+  %"7" = add i64 %"6", 8
+  %"8" = inttoptr i64 %"7" to i64*
+  %"9" = load i64, i64* %"8"
+  ret i64 %"9"
+}
+
+define i64 @"function_1682"()
+{
+dec_label_pc_1682:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551572
+  %"3" = inttoptr i64 %"2" to i32*
+  %"4" = load i32, i32* %"3"
+  %"5" = sext i32 %"4" to i64
+  %"6" = add i64 %"1", 18446744073709551576
+  %"7" = inttoptr i64 %"6" to i64*
+  %"8" = load i64, i64* %"7"
+  %"9" = mul i64 %"5", 8
+  %"10" = add i64 %"9", %"8"
+  %"11" = inttoptr i64 %"10" to i64*
+  %"12" = load i64, i64* %"11"
+  ret i64 %"12"
+}
+
+define i64 @"function_16a4"()
+{
+dec_label_pc_16a4:
+  ret i64 0
+}
+
+declare i32 @"__libc_start_main"(i64 %"0", i32 %"1", i8** %"2", void ()* %"3", void ()* %"4", void ()* %"5")
+
+declare void @"__gmon_start__"()
+
+declare void @"__cxa_finalize"(i64* %"0")
+
+declare i64 @"__asm_hlt"()
+

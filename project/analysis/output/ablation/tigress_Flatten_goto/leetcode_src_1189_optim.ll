@@ -1,0 +1,254 @@
+; ModuleID = "/root/project/analysis/output/TheAlgorithms/tigress_Flatten_goto/leetcode_src_1189.ll"
+target triple = "unknown-unknown-unknown"
+target datalayout = ""
+%"timespec" = type {i64, i32}
+%"type_0" = type {i32, i32, i32, i32}
+%"timespec.0" = type {i64, i32}
+@"global_var_4010" = global i64 0
+@"global_var_4020" = global i64 0
+@"global_var_4028" = global i64 0
+@"global_var_4018" = global i64 0
+@"0" = internal global i32 undef
+define void @"function_1040"(i64* %"d")
+{
+label_6651129108452846605:
+  call void @"__cxa_finalize"(i64* %"d")
+  ret void
+}
+
+define void @"function_1050"()
+{
+label_3670832320521876246:
+  call void @"__stack_chk_fail"()
+  ret void
+}
+
+define i64 @"deregister_tm_clones"()
+{
+label_773560379948800878:
+  ret i64 ptrtoint (i64* @global_var_4010 to i64)
+}
+
+define i64 @"register_tm_clones"()
+{
+label_4869316909035260159:
+  ret i64 0
+}
+
+define i64 @"__do_global_dtors_aux"()
+{
+label_4465339896721305830:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = load i8, i8* bitcast (i64* @global_var_4010 to i8*)
+  %"3" = icmp eq i8 %"2", 0
+  %"4" = icmp eq i1 %"3", 0
+  br i1 %"4", label %"label_4405481943182983439", label %"label_6100879763038581554"
+label_4405481943182983439:
+  %"5" = load i64, i64* inttoptr (i64 16376 to i64*)
+  %"6" = icmp eq i64 %"5", 0
+  br i1 %"6", label %"label_826622112453286366", label %"label_7573789423670743474"
+label_6100879763038581554:
+  ret i64 %"1"
+label_826622112453286366:
+  %"7" = load i64, i64* inttoptr (i64 16392 to i64*)
+  %"8" = inttoptr i64 %"7" to i64*
+  call void @"__cxa_finalize"(i64* %"8")
+  br label %"label_7573789423670743474"
+label_7573789423670743474:
+  %"9" = call i64 @"deregister_tm_clones"()
+  store i8 1, i8* bitcast (i64* @global_var_4010 to i8*)
+  ret i64 %"9"
+}
+
+define i64 @"frame_dummy"()
+{
+label_7031870069901780140:
+  %"0" = call i64 @"register_tm_clones"()
+  ret i64 %"0"
+}
+
+define i64 @"maxNumberOfBalloons"(i64 %"arg1")
+{
+label_1185553381973872660:
+  %"stack_var_-8" = alloca i64, i32 1
+  %"0" = ptrtoint i64* %"stack_var_-8" to i64
+  %"1" = call i64 @"__readfsqword"(i64 40)
+  %"2" = add i64 %"0", 18446744073709551480
+  %"3" = inttoptr i64 %"2" to i64*
+  %"4" = load i64, i64* %"3"
+  ret i64 %"4"
+}
+
+define i64 @"function_1310"()
+{
+label_5925425014817435737:
+  %"0" = alloca i64, i32 1
+  %"rax.0.reg2mem" = alloca i64, i32 1
+  %"storemerge12.reg2mem" = alloca i32, i32 1
+  %".reg2mem14" = alloca i32, i32 1
+  %".reg2mem" = alloca i8, i32 1
+  %".pre-phi5.reg2mem" = alloca i32*, i32 1
+  %".pre-phi9.reg2mem" = alloca i32*, i32 1
+  %".pre-phi11.reg2mem" = alloca i64, i32 1
+  %".pre-phi13.reg2mem" = alloca i32*, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = add i64 %"1", 18446744073709551288
+  %"3" = inttoptr i64 %"2" to i64*
+  %"4" = load i64, i64* %"3"
+  %"5" = add i64 %"1", 18446744073709551312
+  %"6" = inttoptr i64 %"5" to i64*
+  store i64 %"4", i64* %"6"
+  %"7" = inttoptr i64 %"4" to i8*
+  %"8" = load i8, i8* %"7"
+  %"9" = icmp eq i8 %"8", 0
+  br i1 %"9", label %"label_8978625311662432537", label %"label_8625222519408382417"
+label_8978625311662432537:
+  %"10" = add i64 %"1", 18446744073709551328
+  %"11" = inttoptr i64 %"10" to i32*
+  %"12" = add i64 %"1", 18446744073709551332
+  %"13" = inttoptr i64 %"12" to i32*
+  %"14" = add i64 %"1", 18446744073709551336
+  %"15" = inttoptr i64 %"14" to i32*
+  %"16" = add i64 %"1", 18446744073709551340
+  %"17" = inttoptr i64 %"16" to i32*
+  %"18" = add i64 %"1", 18446744073709551344
+  %"19" = inttoptr i64 %"18" to i32*
+  store i8 %"8", i8* %".reg2mem"
+  br label %"label_1528160012173974934"
+label_8625222519408382417:
+  %".pre3" = add i64 %"1", 18446744073709551336
+  %".pre4" = inttoptr i64 %".pre3" to i32*
+  %".pre6" = add i64 %"1", 18446744073709551340
+  %".pre8" = inttoptr i64 %".pre6" to i32*
+  %".pre10" = add i64 %"1", 18446744073709551328
+  %".pre12" = inttoptr i64 %".pre10" to i32*
+  store i32* %".pre12", i32** %".pre-phi13.reg2mem"
+  store i64 %".pre10", i64* %".pre-phi11.reg2mem"
+  store i32* %".pre8", i32** %".pre-phi9.reg2mem"
+  store i32* %".pre4", i32** %".pre-phi5.reg2mem"
+  br label %"label_1504622691564863978"
+label_1528160012173974934:
+  %".reload" = load i8, i8* %".reg2mem"
+  %"20" = icmp eq i8 %".reload", 98
+  %"21" = icmp eq i1 %"20", 0
+  br i1 %"21", label %"label_4398823193879292370", label %"label_6050494469778103207"
+label_4398823193879292370:
+  %"22" = load i32, i32* %"11"
+  %"23" = add i32 %"22", 1
+  store i32 %"23", i32* %"11"
+  br label %"label_1705581611407968941"
+label_6050494469778103207:
+  %"24" = icmp eq i8 %".reload", 97
+  %"25" = icmp eq i1 %"24", 0
+  br label %"label_7458740126335069656"
+label_7458740126335069656:
+  %"26" = load i32, i32* %"13"
+  %"27" = add i32 %"26", 1
+  store i32 %"27", i32* %"13"
+  br label %"label_1705581611407968941"
+label_1705581611407968941:
+  %"28" = load i64, i64* %"6"
+  %"29" = add i64 %"28", 1
+  store i64 %"29", i64* %"6"
+  %"30" = inttoptr i64 %"29" to i8*
+  %"31" = load i8, i8* %"30"
+  %"32" = icmp eq i8 %"31", 0
+  store i32* %"11", i32** %".pre-phi13.reg2mem"
+  store i64 %"10", i64* %".pre-phi11.reg2mem"
+  store i32* %"17", i32** %".pre-phi9.reg2mem"
+  store i32* %"15", i32** %".pre-phi5.reg2mem"
+  store i8 %"31", i8* %".reg2mem"
+  br i1 %"32", label %"label_1528160012173974934", label %"label_1504622691564863978"
+label_1504622691564863978:
+  %".pre-phi5.reload" = load i32*, i32** %".pre-phi5.reg2mem"
+  %".pre-phi9.reload" = load i32*, i32** %".pre-phi9.reg2mem"
+  %".pre-phi11.reload" = load i64, i64* %".pre-phi11.reg2mem"
+  %".pre-phi13.reload" = load i32*, i32** %".pre-phi13.reg2mem"
+  %"33" = load i32, i32* %".pre-phi5.reload"
+  %"34" = icmp slt i32 %"33", 0
+  %"35" = zext i1 %"34" to i32
+  %"36" = add i32 %"33", %"35"
+  %"37" = ashr i32 %"36", 1
+  store i32 %"37", i32* %".pre-phi5.reload"
+  %"38" = load i32, i32* %".pre-phi9.reload"
+  %"39" = icmp slt i32 %"38", 0
+  %"40" = zext i1 %"39" to i32
+  %"41" = add i32 %"38", %"40"
+  %"42" = ashr i32 %"41", 1
+  store i32 %"42", i32* %".pre-phi9.reload"
+  %"43" = load i32, i32* %".pre-phi13.reload"
+  %"44" = add i64 %"1", 18446744073709551308
+  %"45" = inttoptr i64 %"44" to i32*
+  store i32 %"43", i32* %"45"
+  %"46" = add i64 %"1", 18446744073709551304
+  %"47" = inttoptr i64 %"46" to i32*
+  store i32 1, i32* %"47"
+  store i32 1, i32* %"storemerge12.reg2mem"
+  br label %"label_2194757077094856129"
+label_2194757077094856129:
+  %"storemerge12.reload" = load i32, i32* %"storemerge12.reg2mem"
+  %"48" = sext i32 %"storemerge12.reload" to i64
+  %"49" = mul i64 %"48", 4
+  %"50" = add i64 %"49", %".pre-phi11.reload"
+  %"51" = inttoptr i64 %"50" to i32*
+  %"52" = load i32, i32* %"51"
+  %"53" = zext i32 %"52" to i64
+  %"54" = load i32, i32* %"45"
+  %"55" = sext i32 %"54" to i64
+  %"56" = icmp sgt i64 %"55", %"53"
+  store i32 %"storemerge12.reload", i32* %".reg2mem14"
+  br i1 %"56", label %"label_76731959434121082", label %"label_4057441663047815819"
+label_4057441663047815819:
+  store i32 %"52", i32* %"45"
+  %".pre" = load i32, i32* %"47"
+  store i32 %".pre", i32* %".reg2mem14"
+  br label %"label_76731959434121082"
+label_76731959434121082:
+  %".reload15" = load i32, i32* %".reg2mem14"
+  %"57" = add i32 %".reload15", 1
+  store i32 %"57", i32* %"47"
+  %"58" = icmp sgt i32 %"57", 4
+  store i32 %"57", i32* %"storemerge12.reg2mem"
+  br i1 %"58", label %"label_2194757077094856129", label %"label_954533365559310825"
+label_954533365559310825:
+  %"59" = load i32, i32* %"45"
+  %"60" = zext i32 %"59" to i64
+  %"61" = add i64 %"1", 18446744073709551608
+  %"62" = inttoptr i64 %"61" to i64*
+  %"63" = load i64, i64* %"62"
+  %"64" = call i64 @"__readfsqword"(i64 40)
+  %"65" = icmp eq i64 %"63", %"64"
+  store i64 %"60", i64* %"rax.0.reg2mem"
+  br i1 %"65", label %"label_1423341543471775827", label %"label_8999793071520641185"
+label_1423341543471775827:
+  call void @"__stack_chk_fail"()
+  store i64 ptrtoint (i32* @0 to i64), i64* %"rax.0.reg2mem"
+  br label %"label_8999793071520641185"
+label_8999793071520641185:
+  %"rax.0.reload" = load i64, i64* %"rax.0.reg2mem"
+  ret i64 %"rax.0.reload"
+}
+
+define i64 @"main"(i64 %"argc", i8** %"argv")
+{
+label_3449830270840299074:
+  %"0" = ptrtoint i8** %"argv" to i64
+  %"1" = trunc i64 %"argc" to i32
+  store i32 %"1", i32* bitcast (i64* @global_var_4018 to i32*)
+  store i64 %"0", i64* @"global_var_4028"
+  ret i64 0
+}
+
+declare void @"__stack_chk_fail"()
+
+declare i32 @"__libc_start_main"(i64 %"0", i32 %"1", i8** %"2", void ()* %"3", void ()* %"4", void ()* %"5")
+
+declare void @"__gmon_start__"()
+
+declare void @"__cxa_finalize"(i64* %"0")
+
+declare i64 @"__asm_hlt"()
+
+declare i64 @"__readfsqword"(i64 %"0")
+

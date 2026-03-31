@@ -1,0 +1,77 @@
+; ModuleID = "/root/project/baseline/llm/output/deepseek/TheAlgorithms/polaris_bcf/leetcode_src_201.ll"
+target triple = "unknown-unknown-unknown"
+target datalayout = ""
+%"timespec" = type {i64, i32}
+%"type_0" = type {i32, i32, i32, i32}
+%"timespec.0" = type {i64, i32}
+@"global_var_4028" = global i64 0
+@"global_var_3ff8" = global i64 0
+@"0" = internal global i32 undef
+@"global_var_402c" = global i32 0
+@"global_var_4048" = global i32 0
+@"global_var_402d" = global i32 0
+@"global_var_405c" = global i32 0
+@"global_var_403c" = global i32 0
+@"global_var_405d" = global i32 0
+@"global_var_4058" = global i32 0
+@"global_var_4038" = global i32 0
+@"global_var_4059" = global i32 0
+@"global_var_4050" = global i32 0
+@"global_var_4030" = global i32 0
+@"global_var_4051" = global i32 0
+@"global_var_4054" = global i32 0
+@"global_var_4034" = global i32 0
+@"global_var_4055" = global i32 0
+@"global_var_404c" = global i32 0
+@"global_var_4068" = global i32 0
+@"global_var_404d" = global i32 0
+@"global_var_4044" = global i32 0
+@"global_var_4064" = global i32 0
+@"global_var_4045" = global i32 0
+@"global_var_4040" = global i32 0
+@"global_var_4060" = global i32 0
+@"global_var_4041" = global i32 0
+
+
+
+
+
+define i64 @"rangeBitwiseAnd"(i64 %arg1, i64 %arg2) {
+entry:
+  %start = trunc i64 %arg1 to i32
+  %end = trunc i64 %arg2 to i32
+  
+  br label %loop
+
+loop:
+  %current_end = phi i32 [ %end, %entry ], [ %new_end, %loop ]
+  %new_end = and i32 %current_end, sub i32 %current_end, 1  ; current_end & (current_end - 1)
+  
+  %diff = sub i32 %start, %new_end
+  %xor = xor i32 %start, %new_end
+  %xor_diff = xor i32 %diff, %start
+  %sign_check = and i32 %xor_diff, %xor
+  %sign_diff = icmp slt i32 %sign_check, 0
+  %diff_sign = icmp slt i32 %diff, 0
+  %sign_compare = icmp ne i1 %diff_sign, %sign_diff
+  %continue = icmp eq i1 %sign_compare, 0
+  %should_continue = icmp eq i1 %continue, 0
+  
+  br i1 %should_continue, label %exit, label %loop
+
+exit:
+  %result = zext i32 %current_end to i64
+  ret i64 %result
+}
+
+define i64 @main(i64 %argc, i8** %argv)
+{
+entry:
+  ret i64 0
+}
+
+
+
+
+declare i64 @"__asm_hlt"()
+

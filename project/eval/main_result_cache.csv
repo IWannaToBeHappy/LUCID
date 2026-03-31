@@ -1,0 +1,612 @@
+file_path,dir_name,func_name,origin_cyc,origin_depth,origin_tfps,obf_cyc,obf_depth,obf_tfps,optim_cyc,optim_depth,optim_tfps,opt_cyc,opt_depth,opt_tfps,deflat_deflat_cyc,deflat_deflat_depth,deflat_deflat_tfps,deflat_bogus_cyc,deflat_bogus_depth,deflat_bogus_tfps,deepseek_cyc,deepseek_depth,deepseek_tfps
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_434.ll,polaris_bcf,countSegments,3,2,2,5,3,3*3**omega + 1,4,2,2*2**omega + 1,5,4,3*3**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/exercism_isogram_isogram.ll,polaris_bcf,is_isogram,5,4,2*2**omega + 1,5,4,2*2**omega + 1,5,4,2*2**omega + 1,1,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_136.ll,polaris_bcf,singleNumber,3,2,2,3,1,2,2,1,1,3,3,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_169.ll,polaris_bcf,majorityElement,4,3,2*2**omega + 1,5,3,3*3**omega + 1,3,3,2,5,4,3*3**omega + 1,-1,-1,-1,-1,-1,-1,5,3,3*3**omega + 1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_997.ll,polaris_bcf,findJudge,8,5,8*3**omega + 2,8,5,8*3**omega + 2,7,4,6*2**omega + 2,8,5,8*3**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_153.ll,polaris_bcf,findMin,3,2,2,3,2,2,3,2,2,3,3,2,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_62.ll,polaris_bcf,uniquePaths,8,6,4*3**omega + 2,9,4,8*3**omega + 4,9,4,8*3**omega + 4,9,5,8*3**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/numerical_methods_lagrange_theorem.ll,polaris_bcf,main,9,6,8*2**omega + 8,9,6,8*2**omega + 8,8,8,12,1,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_69.ll,polaris_bcf,mySqrt,4,3,3,6,5,5*3**omega + 1,6,5,5*3**omega + 1,5,5,5*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_509.ll,polaris_bcf,fib,3,2,3,3,2,3,2,1,2,2,1,3,-1,-1,-1,-1,-1,-1,1,2,3
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_268.ll,polaris_bcf,missingNumber,3,2,2,3,1,2,3,1,2,3,2,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_13.ll,polaris_bcf,romanToInt,3,3,3,3,2,3,3,2,3,3,2,3,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_389.ll,polaris_bcf,findTheDifference,5,2,4,5,2,4,5,2,4,5,4,4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_201.ll,polaris_bcf,rangeBitwiseAnd,3,1,2,3,1,2,3,1,2,3,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_7.ll,polaris_bcf,reverse,6,4,5,9,6,10*3**omega + 1,2,1,2,10,6,8*3**omega + 1,1,0,1,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_387.ll,polaris_bcf,firstUniqChar,6,3,6,6,3,6,5,4,3,6,3,6,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/project_euler_problem_7_sol.ll,polaris_bcf,main,6,4,4*4**omega,6,4,4*4**omega,2,3,1,6,5,4*4**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/project_euler_problem_3_sol2.ll,polaris_bcf,main,5,3,2*3**omega + 1,6,2,4*3**omega + 2,6,2,4*3**omega + 2,1,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/project_euler_problem_1_sol3.ll,polaris_bcf,main,9,7,8,9,7,8,8,7,7,1,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_42.ll,polaris_bcf,trap,5,3,4,5,2,4,4,2,2,5,2,4,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_283.ll,polaris_bcf,moveZeroes,6,3,4*2**omega + 2,6,2,4*2**omega + 2,6,2,4*2**omega + 2,6,4,4*2**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_852.ll,polaris_bcf,peakIndexInMountainArray,6,4,4*3**omega + 1,7,4,7*4**omega + 1,7,4,7*4**omega + 1,7,5,7*4**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_931.ll,polaris_bcf,minFallingPathSum,8,8,8*4**omega + 1,9,5,10*5**omega + 2,7,7,4*3**omega + 2,9,5,10*5**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_1189.ll,polaris_bcf,maxNumberOfBalloons,-1,-1,-1,5,3,2*2**omega + 1,3,3,2,4,2,2*2**omega + 1,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_4.ll,polaris_bcf,findMedianSortedArrays,11,5,24*2**omega + 6,13,5,72*2**omega + 36,13,5,72*2**omega + 36,13,5,72*2**omega + 36,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/project_euler_problem_1_sol4.ll,polaris_bcf,main,7,3,4*5**omega + 1,7,4,4*5**omega + 1,7,7,2*5**omega + 1,7,4,4*5**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_344.ll,polaris_bcf,reverseString,3,2,2,3,1,2,3,1,2,3,3,2,-1,-1,-1,3,1,2,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/project_euler_problem_2_so1.ll,polaris_bcf,main,3,2,2,3,2,2,2,1,1,3,2,2,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_1524.ll,polaris_bcf,numOfSubarrays,4,3,2*2**omega + 1,4,2,2*2**omega + 1,3,2,1,4,2,2*2**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_27.ll,polaris_bcf,removeElement,4,3,2*2**omega + 1,4,3,2*2**omega + 1,4,3,2*2**omega + 1,4,3,2*2**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_1089.ll,polaris_bcf,duplicateZeros,6,5,3*3**omega + 1,7,4,6*3**omega + 2,7,4,6*3**omega + 2,7,5,6*3**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/math_is_armstrong.ll,polaris_bcf,main,4,2,4,4,2,4,3,3,2,1,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_807.ll,polaris_bcf,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,9,3,4*3**(2*omega) + 4*3**omega + 1,9,3,4*3**(2*omega) + 4*3**omega + 1,9,4,4*3**(2*omega) + 4*3**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_1653.ll,polaris_bcf,minimumDeletions,3,2,2,3,1,2,2,1,1,3,3,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_540.ll,polaris_bcf,singleNonDuplicate,4,2,2*2**omega + 1,6,3,4*4**omega + 1,6,3,4*4**omega + 1,5,3,4*4**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/project_euler_problem_7_sol2.ll,polaris_bcf,main,5,6,4**omega,6,4,3*5**omega,2,4,1,1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_1695.ll,polaris_bcf,maximumUniqueSubarray,5,3,2*3**omega + 1,6,3,4*4**omega + 1,6,3,4*4**omega + 1,6,4,4*4**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_26.ll,polaris_bcf,removeDuplicates,4,3,2*2**omega + 1,4,2,2*2**omega + 1,4,2,2*2**omega + 1,4,2,2*2**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_2256.ll,polaris_bcf,minimumAverageDifference,5,4,2*2**omega + 1,7,5,8*3**omega + 2,7,5,8*3**omega + 2,7,5,8*3**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_771.ll,polaris_bcf,numJewelsInStones,5,3,4,5,2,4,5,2,4,5,2,4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_45.ll,polaris_bcf,jump,9,7,7*5**omega + 1,9,6,5*6**omega + 1,10,12,2*7**omega + 1,9,6,5*6**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_442.ll,polaris_bcf,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_442.ll,polaris_bcf,findDuplicates,4,3,2*2**omega + 1,4,3,2*2**omega + 1,4,3,2*2**omega + 1,4,2,2*2**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_1137.ll,polaris_bcf,tribonacci,5,3,4,6,4,5,2,2,2,3,5,5,-1,-1,-1,-1,-1,-1,5,4,4
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_674.ll,polaris_bcf,findLengthOfLCIS,5,4,2*2**omega + 2,6,4,3*3**omega + 2,6,4,3*3**omega + 2,6,4,3*3**omega + 2,-1,-1,-1,-1,-1,-1,5,5,3**omega + 1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_189.ll,polaris_bcf,rotate,5,3,2*3**omega + 1,5,2,2*3**omega + 1,4,2,2*2**omega + 1,5,4,2*3**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_2270.ll,polaris_bcf,waysToSplitArray,5,3,3,6,3,4*2**omega + 2,6,3,4*2**omega + 2,6,4,4*2**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcf/leetcode_src_14.ll,polaris_bcf,findMaxConsecutiveOnes,7,4,3*5**omega + 1,10,4,18*8**omega + 1,10,5,10*8**omega + 1,3,4,4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_434.ll,polaris_fla,countSegments,3,2,2,8,2,7**omega,4,12,3**omega,8,2,7**omega,3,3,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/exercism_isogram_isogram.ll,polaris_fla,is_isogram,5,4,2*2**omega + 1,12,2,11**omega,4,17,2*2**omega,12,2,11**omega,5,4,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_136.ll,polaris_fla,singleNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,3,3,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_169.ll,polaris_fla,majorityElement,4,3,2*2**omega + 1,11,2,10**omega,4,14,3**omega,11,2,10**omega,4,3,2*2**omega + 1,-1,-1,-1,4,4,3**omega
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_997.ll,polaris_fla,findJudge,8,5,8*3**omega + 2,15,2,14**omega,6,20,2*3**omega,15,2,14**omega,8,5,8*3**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_153.ll,polaris_fla,findMin,3,2,2,7,2,6**omega,3,11,2**omega,7,2,6**omega,3,2,2,6,2,5**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_62.ll,polaris_fla,uniquePaths,8,6,4*3**omega + 2,17,2,16**omega,5,26,2**omega,16,2,15**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/numerical_methods_lagrange_theorem.ll,polaris_fla,main,9,6,8*2**omega + 8,19,2,18**omega,6,29,3**omega,19,2,18**omega,9,6,8*2**omega + 8,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/project_euler_problem_1_sol1.ll,polaris_fla,main,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,3,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_2304.ll,polaris_fla,minPathCost,10,9,4*6**omega + 2,34,2,33**omega,10,31,14**omega,33,2,32**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_69.ll,polaris_fla,mySqrt,4,3,3,11,2,10**omega,5,15,2*3**omega,11,2,10**omega,4,2,3,-1,-1,-1,3,4,2*2**omega
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_509.ll,polaris_fla,fib,3,2,3,7,2,6**omega,3,8,3,7,2,6**omega,3,1,3,-1,-1,-1,1,2,3
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_268.ll,polaris_fla,missingNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,3,2,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_13.ll,polaris_fla,romanToInt,3,3,3,29,3,2*28**omega,2,13,2,29,3,2*28**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_389.ll,polaris_fla,findTheDifference,5,2,4,9,2,8**omega,3,14,1,9,2,8**omega,5,2,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_201.ll,polaris_fla,rangeBitwiseAnd,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,3,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/math_collatz.ll,polaris_fla,main,4,2,4,11,2,10**omega,4,18,2*2**omega,11,2,10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_7.ll,polaris_fla,reverse,6,4,5,13,2,12**omega,8,19,7*3**omega,13,2,12**omega,6,5,5,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_387.ll,polaris_fla,firstUniqChar,6,3,6,12,2,11**omega,4,17,2,12,2,11**omega,6,3,6,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/project_euler_problem_3_sol2.ll,polaris_fla,main,5,3,2*3**omega + 1,9,2,8**omega,4,12,2**omega,9,2,8**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/conversions_binary_to_hexadecimal.ll,polaris_fla,main,3,2,2,4,2,3**omega,2,6,1,4,2,3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/project_euler_problem_1_sol3.ll,polaris_fla,main,9,7,8,17,2,16**omega,8,24,7,17,2,16**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/conversions_decimal_to_binary.ll,polaris_fla,main,7,5,6,14,2,13**omega,5,20,2,14,2,13**omega,7,4,9,13,2,12**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_283.ll,polaris_fla,moveZeroes,6,3,4*2**omega + 2,11,2,10**omega,4,14,2**omega,11,2,10**omega,6,3,4*2**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_852.ll,polaris_fla,peakIndexInMountainArray,6,4,4*3**omega + 1,13,2,12**omega,6,17,2*4**omega,13,2,12**omega,6,3,4*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_931.ll,polaris_fla,minFallingPathSum,8,8,8*4**omega + 1,26,2,25**omega,9,22,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_1189.ll,polaris_fla,maxNumberOfBalloons,-1,-1,-1,25,2,24**omega,9,20,12**omega,25,2,24**omega,5,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_4.ll,polaris_fla,findMedianSortedArrays,11,5,24*2**omega + 6,24,2,23**omega,10,20,3*12**omega,24,2,23**omega,10,7,24*3**omega,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/project_euler_problem_1_sol4.ll,polaris_fla,main,7,3,4*5**omega + 1,11,2,10**omega,5,17,4**omega,11,2,10**omega,7,3,4*5**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_344.ll,polaris_fla,reverseString,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,3,2,2,4,2,3**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/project_euler_problem_2_so1.ll,polaris_fla,main,3,2,2,6,2,5**omega,3,9,2**omega,6,2,5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_63.ll,polaris_fla,uniquePathsWithObstacles,10,9,7*7**omega + 2,26,2,25**omega,9,33,7**omega + 1,26,3,25**omega,10,9,7*7**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_1524.ll,polaris_fla,numOfSubarrays,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_27.ll,polaris_fla,removeElement,4,3,2*2**omega + 1,7,2,6**omega,4,8,1,7,2,6**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_1089.ll,polaris_fla,duplicateZeros,6,5,3*3**omega + 1,13,2,12**omega,3,9,0,13,2,12**omega,6,5,3*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/math_is_armstrong.ll,polaris_fla,main,4,2,4,7,2,6**omega,3,10,2,7,2,6**omega,4,2,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_807.ll,polaris_fla,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,26,2,25**omega,11,39,18**omega + 2*6**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_1653.ll,polaris_fla,minimumDeletions,3,2,2,11,2,10**omega,4,14,2*2**omega,11,2,10**omega,3,2,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/math_large_factorials.ll,polaris_fla,main,10,9,4*8**omega + 1,26,2,25**omega,8,32,7**omega,26,2,25**omega,10,8,4*8**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_540.ll,polaris_fla,singleNonDuplicate,4,2,2*2**omega + 1,13,2,12**omega,5,13,4**omega,13,2,12**omega,4,2,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/project_euler_problem_7_sol2.ll,polaris_fla,main,5,6,4**omega,14,2,13**omega,5,17,4**omega,14,2,13**omega,5,6,4**omega,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_1695.ll,polaris_fla,maximumUniqueSubarray,5,3,2*3**omega + 1,10,2,9**omega,4,18,3**omega,10,2,9**omega,5,3,2*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_26.ll,polaris_fla,removeDuplicates,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_2256.ll,polaris_fla,minimumAverageDifference,5,4,2*2**omega + 1,13,2,12**omega,5,20,3**omega,13,3,12**omega,5,5,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_771.ll,polaris_fla,numJewelsInStones,5,3,4,9,2,8**omega,3,14,1,9,2,8**omega,5,4,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_45.ll,polaris_fla,jump,9,7,7*5**omega + 1,20,2,19**omega,20,2,19**omega,20,2,19**omega,9,6,5*6**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_442.ll,polaris_fla,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_442.ll,polaris_fla,findDuplicates,4,3,2*2**omega + 1,7,2,6**omega,4,8,1,7,2,6**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_1137.ll,polaris_fla,tribonacci,5,3,4,13,2,12**omega,5,20,4,13,2,12**omega,5,4,4,-1,-1,-1,2,5,4
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_674.ll,polaris_fla,findLengthOfLCIS,5,4,2*2**omega + 2,14,2,13**omega,5,19,3**omega + 1,14,2,13**omega,5,4,2*2**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_189.ll,polaris_fla,rotate,5,3,2*3**omega + 1,9,2,8**omega,3,15,2**omega,9,2,8**omega,5,3,2*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_2270.ll,polaris_fla,waysToSplitArray,5,3,3,11,2,10**omega,4,17,2**omega,11,2,10**omega,5,3,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_fla/leetcode_src_14.ll,polaris_fla,findMaxConsecutiveOnes,7,4,3*5**omega + 1,16,2,15**omega,7,27,6**omega,16,2,15**omega,7,3,4*5**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_434.ll,polaris_flaindbr,countSegments,3,2,2,8,2,7**omega,4,12,3**omega,8,2,7**omega,2,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/exercism_isogram_isogram.ll,polaris_flaindbr,is_isogram,5,4,2*2**omega + 1,12,2,11**omega,4,17,2*2**omega,12,2,11**omega,2,3,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_136.ll,polaris_flaindbr,singleNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_169.ll,polaris_flaindbr,majorityElement,4,3,2*2**omega + 1,11,2,10**omega,4,14,3**omega,11,2,10**omega,1,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_997.ll,polaris_flaindbr,findJudge,8,5,8*3**omega + 2,15,2,14**omega,6,20,2*3**omega,15,2,14**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_153.ll,polaris_flaindbr,findMin,3,2,2,7,2,6**omega,3,11,2**omega,7,2,6**omega,1,2,3,6,2,5**omega,3,3,2**omega
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_62.ll,polaris_flaindbr,uniquePaths,8,6,4*3**omega + 2,17,2,16**omega,5,26,2**omega,16,2,15**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/numerical_methods_lagrange_theorem.ll,polaris_flaindbr,main,9,6,8*2**omega + 8,19,2,18**omega,6,29,3**omega,19,2,18**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/project_euler_problem_1_sol1.ll,polaris_flaindbr,main,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_2304.ll,polaris_flaindbr,minPathCost,10,9,4*6**omega + 2,34,2,33**omega,10,31,14**omega,33,2,32**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_69.ll,polaris_flaindbr,mySqrt,4,3,3,11,2,10**omega,5,15,2*3**omega,11,2,10**omega,2,3,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_509.ll,polaris_flaindbr,fib,3,2,3,7,2,6**omega,3,8,3,7,2,6**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_268.ll,polaris_flaindbr,missingNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_13.ll,polaris_flaindbr,romanToInt,3,3,3,29,3,2*28**omega,2,13,2,29,3,2*28**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_389.ll,polaris_flaindbr,findTheDifference,5,2,4,9,2,8**omega,3,14,1,9,2,8**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_201.ll,polaris_flaindbr,rangeBitwiseAnd,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/math_collatz.ll,polaris_flaindbr,main,4,2,4,11,2,10**omega,4,18,2*2**omega,11,2,10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_7.ll,polaris_flaindbr,reverse,6,4,5,13,2,12**omega,8,19,7*3**omega,13,2,12**omega,1,0,1,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_387.ll,polaris_flaindbr,firstUniqChar,6,3,6,12,2,11**omega,4,17,2,12,2,11**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/project_euler_problem_3_sol2.ll,polaris_flaindbr,main,5,3,2*3**omega + 1,9,2,8**omega,4,12,2**omega,9,2,8**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/conversions_binary_to_hexadecimal.ll,polaris_flaindbr,main,3,2,2,4,2,3**omega,2,6,1,4,2,3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/project_euler_problem_1_sol3.ll,polaris_flaindbr,main,9,7,8,17,2,16**omega,8,24,7,17,2,16**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_42.ll,polaris_flaindbr,trap,5,3,4,24,2,23**omega,8,29,10**omega,24,2,23**omega,-1,-1,-1,4,2,3**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/conversions_decimal_to_binary.ll,polaris_flaindbr,main,7,5,6,14,2,13**omega,5,20,2,14,2,13**omega,1,1,2,13,2,12**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_283.ll,polaris_flaindbr,moveZeroes,6,3,4*2**omega + 2,11,2,10**omega,4,14,2**omega,11,2,10**omega,2,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_852.ll,polaris_flaindbr,peakIndexInMountainArray,6,4,4*3**omega + 1,13,2,12**omega,6,17,2*4**omega,13,2,12**omega,3,4,8,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_931.ll,polaris_flaindbr,minFallingPathSum,8,8,8*4**omega + 1,26,2,25**omega,9,22,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_1189.ll,polaris_flaindbr,maxNumberOfBalloons,-1,-1,-1,25,2,24**omega,9,20,12**omega,25,2,24**omega,1,0,1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/project_euler_problem_1_sol4.ll,polaris_flaindbr,main,7,3,4*5**omega + 1,11,2,10**omega,5,17,4**omega,11,2,10**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_344.ll,polaris_flaindbr,reverseString,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,1,1,2,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/project_euler_problem_2_so1.ll,polaris_flaindbr,main,3,2,2,6,2,5**omega,3,9,2**omega,6,2,5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_63.ll,polaris_flaindbr,uniquePathsWithObstacles,10,9,7*7**omega + 2,26,2,25**omega,9,33,7**omega + 1,26,3,25**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_1524.ll,polaris_flaindbr,numOfSubarrays,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,2,3,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_27.ll,polaris_flaindbr,removeElement,4,3,2*2**omega + 1,7,2,6**omega,3,12,2**omega,7,2,6**omega,2,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_1089.ll,polaris_flaindbr,duplicateZeros,6,5,3*3**omega + 1,13,2,12**omega,3,9,0,13,2,12**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/math_is_armstrong.ll,polaris_flaindbr,main,4,2,4,7,2,6**omega,3,10,2,7,2,6**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_807.ll,polaris_flaindbr,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,26,2,25**omega,8,25,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_1653.ll,polaris_flaindbr,minimumDeletions,3,2,2,11,2,10**omega,4,14,2*2**omega,11,2,10**omega,1,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/math_large_factorials.ll,polaris_flaindbr,main,10,9,4*8**omega + 1,26,2,25**omega,8,32,7**omega,26,2,25**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_540.ll,polaris_flaindbr,singleNonDuplicate,4,2,2*2**omega + 1,13,2,12**omega,5,13,4**omega,13,2,12**omega,1,4,6,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/project_euler_problem_7_sol2.ll,polaris_flaindbr,main,5,6,4**omega,14,2,13**omega,5,17,4**omega,14,2,13**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_1695.ll,polaris_flaindbr,maximumUniqueSubarray,5,3,2*3**omega + 1,10,2,9**omega,4,18,3**omega,10,2,9**omega,2,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_26.ll,polaris_flaindbr,removeDuplicates,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,1,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_2256.ll,polaris_flaindbr,minimumAverageDifference,5,4,2*2**omega + 1,13,2,12**omega,5,20,3**omega,13,3,12**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_771.ll,polaris_flaindbr,numJewelsInStones,5,3,4,9,2,8**omega,3,14,1,9,2,8**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_45.ll,polaris_flaindbr,jump,9,7,7*5**omega + 1,20,2,19**omega,7,32,2*4**omega + 1,20,2,19**omega,3,5,6,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_442.ll,polaris_flaindbr,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_442.ll,polaris_flaindbr,findDuplicates,4,3,2*2**omega + 1,7,2,6**omega,3,11,2**omega,7,2,6**omega,1,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_1137.ll,polaris_flaindbr,tribonacci,5,3,4,13,2,12**omega,5,20,4,13,2,12**omega,-1,-1,-1,-1,-1,-1,2,3,2
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_674.ll,polaris_flaindbr,findLengthOfLCIS,5,4,2*2**omega + 2,14,2,13**omega,5,19,3**omega + 1,14,2,13**omega,1,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_189.ll,polaris_flaindbr,rotate,5,3,2*3**omega + 1,9,2,8**omega,3,15,2**omega,9,2,8**omega,2,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_2270.ll,polaris_flaindbr,waysToSplitArray,5,3,3,11,2,10**omega,4,17,2**omega,11,2,10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flaindbr/leetcode_src_14.ll,polaris_flaindbr,findMaxConsecutiveOnes,7,4,3*5**omega + 1,16,2,15**omega,7,27,6**omega,16,2,15**omega,3,1,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_434.ll,hiraiki_bcfobf,countSegments,3,2,2,6,4,6*3**omega + 2,5,3,4*2**omega + 2,6,4,6*3**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/exercism_isogram_isogram.ll,hiraiki_bcfobf,is_isogram,5,4,2*2**omega + 1,13,11,6*6**omega + 1,13,11,6*6**omega + 1,13,11,6*6**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_136.ll,hiraiki_bcfobf,singleNumber,3,2,2,7,5,2*2**omega + 2,7,5,2*2**omega + 2,8,5,4*2**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_169.ll,hiraiki_bcfobf,majorityElement,4,3,2*2**omega + 1,10,8,2*8**omega,10,8,2*8**omega,10,8,2*8**omega,-1,-1,-1,-1,-1,-1,4,4,3**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_997.ll,hiraiki_bcfobf,findJudge,8,5,8*3**omega + 2,16,11,48*12**omega + 24*6**omega,15,12,32*12**omega + 16*6**omega,15,9,48*12**omega + 24*6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_153.ll,hiraiki_bcfobf,findMin,3,2,2,8,4,4*6**omega + 1,8,5,4*6**omega + 1,8,4,4*6**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_62.ll,hiraiki_bcfobf,uniquePaths,8,6,4*3**omega + 2,21,11,64*35**omega + 32*5**omega + 16*7**omega + 8,21,14,64*35**omega + 32*5**omega + 16*7**omega + 8,20,11,64*30**omega + 32*5**omega + 16*6**omega + 8,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/numerical_methods_lagrange_theorem.ll,hiraiki_bcfobf,main,9,6,8*2**omega + 8,14,16,12*2**omega + 32*6**omega,12,18,8*2**(2*omega) + 6*2**omega,13,14,16*2**(2*omega) + 12*2**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/project_euler_problem_1_sol1.ll,hiraiki_bcfobf,main,3,1,2,5,5,2*4**omega,5,5,2*4**omega,1,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_2304.ll,hiraiki_bcfobf,minPathCost,10,9,4*6**omega + 2,25,16,2*3**omega + 8*51**omega,25,16,2*3**omega + 8*51**omega,24,15,2*2**omega + 16*34**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_69.ll,hiraiki_bcfobf,mySqrt,4,3,3,8,9,3*5**omega + 1,8,9,3*5**omega + 1,8,9,3*5**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_509.ll,hiraiki_bcfobf,fib,3,2,3,5,4,4,2,1,2,5,3,4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_268.ll,hiraiki_bcfobf,missingNumber,3,2,2,3,4,2**omega,3,4,2**omega,3,4,2**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_13.ll,hiraiki_bcfobf,romanToInt,3,3,3,6,7,3*3**omega,6,7,3*3**omega,6,7,3*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_389.ll,hiraiki_bcfobf,findTheDifference,5,2,4,10,4,16*12**omega + 4*3**omega + 4*4**omega + 1,10,4,16*12**omega + 4*3**omega + 4*4**omega + 1,7,5,4*2**(2*omega) + 4*2**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_201.ll,hiraiki_bcfobf,rangeBitwiseAnd,3,1,2,3,2,2,3,2,2,3,2,2,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/math_collatz.ll,hiraiki_bcfobf,main,4,2,4,10,5,48,9,5,48,10,5,48,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_7.ll,hiraiki_bcfobf,reverse,6,4,5,18,11,40*8**omega + 2,6,5,3,17,11,40*8**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_387.ll,hiraiki_bcfobf,firstUniqChar,6,3,6,11,5,2*2**omega + 6*3**omega + 6*6**omega + 2,10,5,2*2**omega + 2*3**omega + 2*6**omega + 2,11,5,2*2**omega + 6*3**omega + 6*6**omega + 2,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/project_euler_problem_7_sol.ll,hiraiki_bcfobf,main,6,4,4*4**omega,19,11,48*10**omega + 4,4,3,4,19,11,48*10**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/project_euler_problem_3_sol2.ll,hiraiki_bcfobf,main,5,3,2*3**omega + 1,8,8,4*3**omega + 4,7,7,2*3**omega + 2,8,8,4*3**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/conversions_binary_to_hexadecimal.ll,hiraiki_bcfobf,main,3,2,2,3,4,2**omega,3,4,2**omega,3,4,2**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/project_euler_problem_1_sol3.ll,hiraiki_bcfobf,main,9,7,8,14,12,56*3**omega + 4,14,12,56*3**omega + 4,14,12,56*3**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_42.ll,hiraiki_bcfobf,trap,5,3,4,19,10,6*54**omega + 2*9**omega,18,10,2*9**omega,18,10,6*45**omega + 2*9**omega,2,1,0,2,2,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_283.ll,hiraiki_bcfobf,moveZeroes,6,3,4*2**omega + 2,12,9,8*10**omega + 2*2**omega,12,9,8*10**omega + 2*2**omega,11,7,8*10**omega + 2*2**omega,-1,-1,-1,-1,-1,-1,4,4,2**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_852.ll,hiraiki_bcfobf,peakIndexInMountainArray,6,4,4*3**omega + 1,8,5,7*5**omega + 1,8,5,7*5**omega + 1,8,5,7*5**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_1189.ll,hiraiki_bcfobf,maxNumberOfBalloons,-1,-1,-1,23,12,2*3**omega + 64*54**omega,10,8,8*4**omega + 2,21,12,2*3**omega + 30*48**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_4.ll,hiraiki_bcfobf,findMedianSortedArrays,11,5,24*2**omega + 6,19,7,18*10**omega + 6*15**omega + 3*2**omega + 6*30**omega + 18*5**omega + 3,17,7,12*10**omega + 4*15**omega + 2*2**omega + 4*30**omega + 12*5**omega + 2,19,7,18*10**omega + 6*15**omega + 3*2**omega + 6*30**omega + 18*5**omega + 3,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/project_euler_problem_1_sol4.ll,hiraiki_bcfobf,main,7,3,4*5**omega + 1,9,5,8*6**omega + 1,8,5,6*5**omega + 1,9,5,8*6**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_344.ll,hiraiki_bcfobf,reverseString,3,2,2,6,7,2*4**omega,6,7,2*4**omega,6,7,2*4**omega,-1,-1,-1,3,4,2**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_1524.ll,hiraiki_bcfobf,numOfSubarrays,4,3,2*2**omega + 1,7,4,8*4**omega + 2,7,6,8*4**omega + 2,7,4,8*4**omega + 2,-1,-1,-1,-1,-1,-1,3,4,2**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_27.ll,hiraiki_bcfobf,removeElement,4,3,2*2**omega + 1,6,4,3*4**omega + 1,6,4,3*4**omega + 1,5,5,2*3**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_1089.ll,hiraiki_bcfobf,duplicateZeros,6,5,3*3**omega + 1,13,10,8*18**omega + 1,13,12,8*18**omega + 1,13,11,8*18**omega + 1,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_807.ll,hiraiki_bcfobf,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,23,10,32*10**omega + 40*7**omega + 320*70**omega + 4,22,10,240*63**omega + 40*7**omega + 24*9**omega + 4,24,10,56*11**omega + 40*7**omega + 560*77**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_1653.ll,hiraiki_bcfobf,minimumDeletions,3,2,2,13,7,32*5**omega + 8,13,9,32*5**omega + 8,12,8,16*4**omega + 8,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_540.ll,hiraiki_bcfobf,singleNonDuplicate,4,2,2*2**omega + 1,12,6,14*9**omega + 2,12,6,14*9**omega + 2,11,5,14*8**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/project_euler_problem_7_sol2.ll,hiraiki_bcfobf,main,5,6,4**omega,15,13,4*12**omega,11,13,4*8**omega,1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_1695.ll,hiraiki_bcfobf,maximumUniqueSubarray,5,3,2*3**omega + 1,12,10,2*10**omega,12,10,2*10**omega,12,10,2*10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_26.ll,hiraiki_bcfobf,removeDuplicates,4,3,2*2**omega + 1,9,5,6*7**omega + 1,9,5,6*7**omega + 1,9,5,6*7**omega + 1,1,0,1,-1,-1,-1,4,4,2*2**omega + 1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_2256.ll,hiraiki_bcfobf,minimumAverageDifference,5,4,2*2**omega + 1,14,5,64*21**omega + 4*3**omega + 16*7**omega + 1,14,9,64*21**omega + 4*3**omega + 16*7**omega + 1,13,9,32*14**omega + 2*2**omega + 16*7**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_771.ll,hiraiki_bcfobf,numJewelsInStones,5,3,4,11,8,8*4**(2*omega) + 2*4**omega,11,10,8*4**(2*omega) + 2*4**omega,11,10,8*4**(2*omega) + 2*4**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_45.ll,hiraiki_bcfobf,jump,9,7,7*5**omega + 1,15,16,5*11**omega + 2,4,5,3,13,16,5*10**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_442.ll,hiraiki_bcfobf,cmpval,1,0,1,3,2,2,3,2,2,3,2,2,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_442.ll,hiraiki_bcfobf,findDuplicates,4,3,2*2**omega + 1,6,7,2*4**omega,6,7,2*4**omega,6,7,2*4**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_1137.ll,hiraiki_bcfobf,tribonacci,5,3,4,8,7,2**omega + 4,3,3,2,6,6,2**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_674.ll,hiraiki_bcfobf,findLengthOfLCIS,5,4,2*2**omega + 2,11,5,8*5**omega + 3,11,5,8*5**omega + 3,8,6,2*2**omega + 3,-1,-1,-1,-1,-1,-1,4,5,3**omega + 1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_189.ll,hiraiki_bcfobf,rotate,5,3,2*3**omega + 1,10,6,2*7**omega + 1,10,10,2*7**omega + 1,10,11,2*7**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_2270.ll,hiraiki_bcfobf,waysToSplitArray,5,3,3,8,6,2**(2*omega) + 2*2**omega + 1,8,7,2**(2*omega) + 2*2**omega + 1,8,8,2**(2*omega) + 2*2**omega + 1,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfobf/leetcode_src_14.ll,hiraiki_bcfobf,findMaxConsecutiveOnes,7,4,3*5**omega + 1,13,5,6*11**omega + 1,10,14,8**omega + 1,13,14,6*11**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_434.ll,hiraiki_cffobf,countSegments,3,2,2,8,2,7**omega,4,12,3**omega,8,2,7**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/exercism_isogram_isogram.ll,hiraiki_cffobf,is_isogram,5,4,2*2**omega + 1,12,2,11**omega,4,17,2*2**omega,12,4,11**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_136.ll,hiraiki_cffobf,singleNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_169.ll,hiraiki_cffobf,majorityElement,4,3,2*2**omega + 1,11,2,10**omega,4,14,3**omega,10,2,9**omega,2,1,0,-1,-1,-1,4,4,3**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_997.ll,hiraiki_cffobf,findJudge,8,5,8*3**omega + 2,15,2,14**omega,6,20,2*3**omega,15,2,14**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_153.ll,hiraiki_cffobf,findMin,3,2,2,7,2,6**omega,3,11,2**omega,7,2,6**omega,2,1,0,6,2,5**omega,3,3,2**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_62.ll,hiraiki_cffobf,uniquePaths,8,6,4*3**omega + 2,17,2,16**omega,5,26,2**omega,17,2,16**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/numerical_methods_lagrange_theorem.ll,hiraiki_cffobf,main,9,6,8*2**omega + 8,19,2,18**omega,6,29,3**omega,19,3,18**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/project_euler_problem_1_sol1.ll,hiraiki_cffobf,main,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_2304.ll,hiraiki_cffobf,minPathCost,10,9,4*6**omega + 2,34,2,33**omega,10,31,14**omega,33,2,32**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_69.ll,hiraiki_cffobf,mySqrt,4,3,3,11,2,10**omega,5,15,2*3**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_509.ll,hiraiki_cffobf,fib,3,2,3,7,2,6**omega,3,8,3,7,2,6**omega,2,1,0,-1,-1,-1,1,2,3
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_268.ll,hiraiki_cffobf,missingNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,2,1,0,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_13.ll,hiraiki_cffobf,romanToInt,3,3,3,41,2,40**omega,17,26,16**omega,41,2,40**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_389.ll,hiraiki_cffobf,findTheDifference,5,2,4,9,2,8**omega,3,14,1,9,2,8**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_201.ll,hiraiki_cffobf,rangeBitwiseAnd,3,1,2,4,2,3**omega,2,6,1,4,3,3**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/math_collatz.ll,hiraiki_cffobf,main,4,2,4,11,2,10**omega,4,18,2*2**omega,11,2,10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_7.ll,hiraiki_cffobf,reverse,6,4,5,13,2,12**omega,8,19,7*3**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_387.ll,hiraiki_cffobf,firstUniqChar,6,3,6,12,2,11**omega,4,17,2,12,2,11**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/project_euler_problem_3_sol2.ll,hiraiki_cffobf,main,5,3,2*3**omega + 1,9,2,8**omega,4,12,2**omega,9,2,8**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/conversions_binary_to_hexadecimal.ll,hiraiki_cffobf,main,3,2,2,4,2,3**omega,2,6,1,4,2,3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/project_euler_problem_1_sol3.ll,hiraiki_cffobf,main,9,7,8,17,2,16**omega,8,24,7,17,2,16**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_42.ll,hiraiki_cffobf,trap,5,3,4,24,2,23**omega,8,29,10**omega,24,2,23**omega,-1,-1,-1,4,2,3**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/conversions_decimal_to_binary.ll,hiraiki_cffobf,main,7,5,6,14,2,13**omega,5,20,2,14,2,13**omega,2,1,0,13,2,12**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_283.ll,hiraiki_cffobf,moveZeroes,6,3,4*2**omega + 2,11,2,10**omega,4,14,2**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_852.ll,hiraiki_cffobf,peakIndexInMountainArray,6,4,4*3**omega + 1,13,2,12**omega,6,17,2*4**omega,12,2,11**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_931.ll,hiraiki_cffobf,minFallingPathSum,8,8,8*4**omega + 1,26,2,25**omega,9,25,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_4.ll,hiraiki_cffobf,findMedianSortedArrays,11,5,24*2**omega + 6,24,2,23**omega,9,20,3*2**(3*omega),24,2,23**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/project_euler_problem_1_sol4.ll,hiraiki_cffobf,main,7,3,4*5**omega + 1,11,2,10**omega,5,17,4**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_344.ll,hiraiki_cffobf,reverseString,3,2,2,5,2,4**omega,2,9,1,5,3,4**omega,2,1,0,4,2,3**omega,2,2,1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/project_euler_problem_2_so1.ll,hiraiki_cffobf,main,3,2,2,6,2,5**omega,3,9,2**omega,6,2,5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_63.ll,hiraiki_cffobf,uniquePathsWithObstacles,10,9,7*7**omega + 2,26,2,25**omega,9,33,7**omega + 1,25,2,24**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_1524.ll,hiraiki_cffobf,numOfSubarrays,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_27.ll,hiraiki_cffobf,removeElement,4,3,2*2**omega + 1,7,2,6**omega,3,12,2**omega,7,2,6**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_1089.ll,hiraiki_cffobf,duplicateZeros,6,5,3*3**omega + 1,13,2,12**omega,5,17,3**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/math_is_armstrong.ll,hiraiki_cffobf,main,4,2,4,7,2,6**omega,3,10,2,7,2,6**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_807.ll,hiraiki_cffobf,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,26,2,25**omega,8,25,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_1653.ll,hiraiki_cffobf,minimumDeletions,3,2,2,11,2,10**omega,4,14,2*2**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/math_large_factorials.ll,hiraiki_cffobf,main,10,9,4*8**omega + 1,26,2,25**omega,8,32,7**omega,26,2,25**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_540.ll,hiraiki_cffobf,singleNonDuplicate,4,2,2*2**omega + 1,13,2,12**omega,5,13,4**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/project_euler_problem_7_sol2.ll,hiraiki_cffobf,main,5,6,4**omega,14,2,13**omega,5,17,4**omega,14,2,13**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_1695.ll,hiraiki_cffobf,maximumUniqueSubarray,5,3,2*3**omega + 1,10,2,9**omega,4,18,3**omega,10,2,9**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_26.ll,hiraiki_cffobf,removeDuplicates,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_2256.ll,hiraiki_cffobf,minimumAverageDifference,5,4,2*2**omega + 1,13,2,12**omega,5,20,3**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_771.ll,hiraiki_cffobf,numJewelsInStones,5,3,4,9,2,8**omega,3,14,1,9,2,8**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_45.ll,hiraiki_cffobf,jump,9,7,7*5**omega + 1,20,2,19**omega,7,32,2*4**omega + 1,20,2,19**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_442.ll,hiraiki_cffobf,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_442.ll,hiraiki_cffobf,findDuplicates,4,3,2*2**omega + 1,7,2,6**omega,3,11,2**omega,7,2,6**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_1137.ll,hiraiki_cffobf,tribonacci,5,3,4,13,2,12**omega,5,20,4,13,2,12**omega,2,1,0,-1,-1,-1,2,5,4
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_674.ll,hiraiki_cffobf,findLengthOfLCIS,5,4,2*2**omega + 2,14,2,13**omega,5,19,3**omega + 1,14,2,13**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_189.ll,hiraiki_cffobf,rotate,5,3,2*3**omega + 1,9,2,8**omega,3,15,2**omega,9,2,8**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_2270.ll,hiraiki_cffobf,waysToSplitArray,5,3,3,11,2,10**omega,4,17,2**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_cffobf/leetcode_src_14.ll,hiraiki_cffobf,findMaxConsecutiveOnes,7,4,3*5**omega + 1,16,2,15**omega,7,27,6**omega,16,2,15**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_434.ll,polaris_flasub,countSegments,3,2,2,8,2,7**omega,4,12,3**omega,8,2,7**omega,3,3,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/exercism_isogram_isogram.ll,polaris_flasub,is_isogram,5,4,2*2**omega + 1,12,2,11**omega,4,17,2*2**omega,12,2,11**omega,5,4,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_136.ll,polaris_flasub,singleNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,3,3,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_169.ll,polaris_flasub,majorityElement,4,3,2*2**omega + 1,11,2,10**omega,4,14,3**omega,11,2,10**omega,4,3,2*2**omega + 1,-1,-1,-1,4,4,3**omega
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_997.ll,polaris_flasub,findJudge,8,5,8*3**omega + 2,15,2,14**omega,6,20,2*3**omega,15,2,14**omega,8,5,8*3**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_153.ll,polaris_flasub,findMin,3,2,2,7,2,6**omega,3,11,2**omega,7,2,6**omega,3,2,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_62.ll,polaris_flasub,uniquePaths,8,6,4*3**omega + 2,17,2,16**omega,5,26,2**omega,16,2,15**omega,8,7,4*3**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/numerical_methods_lagrange_theorem.ll,polaris_flasub,main,9,6,8*2**omega + 8,19,2,18**omega,6,29,3**omega,19,2,18**omega,9,6,8*2**omega + 8,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/project_euler_problem_1_sol1.ll,polaris_flasub,main,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,3,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_2304.ll,polaris_flasub,minPathCost,10,9,4*6**omega + 2,34,2,33**omega,10,31,12**omega,33,2,32**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_69.ll,polaris_flasub,mySqrt,4,3,3,11,2,10**omega,5,15,2*3**omega,11,2,10**omega,4,2,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_509.ll,polaris_flasub,fib,3,2,3,7,2,6**omega,3,5,0,7,2,6**omega,3,1,3,-1,-1,-1,1,2,3
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_13.ll,polaris_flasub,romanToInt,3,3,3,29,3,2*28**omega,2,13,2,29,3,2*28**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_389.ll,polaris_flasub,findTheDifference,5,2,4,9,2,8**omega,3,14,1,9,2,8**omega,5,2,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_201.ll,polaris_flasub,rangeBitwiseAnd,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,3,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/math_collatz.ll,polaris_flasub,main,4,2,4,11,2,10**omega,4,18,2*2**omega,11,2,10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_7.ll,polaris_flasub,reverse,6,4,5,13,2,12**omega,8,13,7*5**omega,13,2,12**omega,6,5,5,-1,-1,-1,6,3,4*4**omega
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_387.ll,polaris_flasub,firstUniqChar,6,3,6,12,2,11**omega,4,17,2,12,2,11**omega,6,4,6,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/project_euler_problem_3_sol2.ll,polaris_flasub,main,5,3,2*3**omega + 1,9,2,8**omega,4,12,2**omega,9,2,8**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/conversions_binary_to_hexadecimal.ll,polaris_flasub,main,3,2,2,4,2,3**omega,2,6,1,4,2,3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/project_euler_problem_1_sol3.ll,polaris_flasub,main,9,7,8,17,2,16**omega,8,24,7,17,2,16**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_42.ll,polaris_flasub,trap,5,3,4,24,2,23**omega,8,29,10**omega,24,2,23**omega,-1,-1,-1,4,2,3**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/conversions_decimal_to_binary.ll,polaris_flasub,main,7,5,6,14,2,13**omega,5,20,2,14,2,13**omega,7,4,9,13,2,12**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_283.ll,polaris_flasub,moveZeroes,6,3,4*2**omega + 2,11,2,10**omega,4,14,2**omega,11,2,10**omega,6,3,4*2**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_852.ll,polaris_flasub,peakIndexInMountainArray,6,4,4*3**omega + 1,13,2,12**omega,6,17,2*4**omega,13,2,12**omega,6,3,4*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_931.ll,polaris_flasub,minFallingPathSum,8,8,8*4**omega + 1,26,2,25**omega,4,19,2**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_1189.ll,polaris_flasub,maxNumberOfBalloons,-1,-1,-1,25,2,24**omega,9,20,12**omega,25,2,24**omega,5,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_4.ll,polaris_flasub,findMedianSortedArrays,11,5,24*2**omega + 6,24,2,23**omega,10,20,3*12**omega,24,2,23**omega,10,7,24*3**omega,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/project_euler_problem_1_sol4.ll,polaris_flasub,main,7,3,4*5**omega + 1,11,2,10**omega,5,17,4**omega,11,2,10**omega,7,3,4*5**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_344.ll,polaris_flasub,reverseString,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,3,2,2,4,2,3**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/project_euler_problem_2_so1.ll,polaris_flasub,main,3,2,2,6,2,5**omega,3,9,2**omega,6,2,5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_63.ll,polaris_flasub,uniquePathsWithObstacles,10,9,7*7**omega + 2,26,2,25**omega,9,33,7**omega + 1,26,3,25**omega,10,9,7*7**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_1524.ll,polaris_flasub,numOfSubarrays,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_27.ll,polaris_flasub,removeElement,4,3,2*2**omega + 1,7,2,6**omega,3,12,2**omega,7,2,6**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_1089.ll,polaris_flasub,duplicateZeros,6,5,3*3**omega + 1,13,2,12**omega,3,9,0,13,2,12**omega,6,5,3*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/math_is_armstrong.ll,polaris_flasub,main,4,2,4,7,2,6**omega,3,10,2,7,2,6**omega,4,2,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_807.ll,polaris_flasub,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,26,2,25**omega,8,25,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_1653.ll,polaris_flasub,minimumDeletions,3,2,2,11,2,10**omega,4,14,2*2**omega,11,2,10**omega,3,2,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/math_large_factorials.ll,polaris_flasub,main,10,9,4*8**omega + 1,26,2,25**omega,8,32,7**omega,26,2,25**omega,10,8,4*8**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_540.ll,polaris_flasub,singleNonDuplicate,4,2,2*2**omega + 1,13,2,12**omega,5,13,4**omega,13,2,12**omega,4,2,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/project_euler_problem_7_sol2.ll,polaris_flasub,main,5,6,4**omega,14,2,13**omega,5,17,4**omega,14,2,13**omega,5,6,4**omega,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_1695.ll,polaris_flasub,maximumUniqueSubarray,5,3,2*3**omega + 1,10,2,9**omega,4,18,3**omega,10,2,9**omega,5,3,2*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_26.ll,polaris_flasub,removeDuplicates,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_2256.ll,polaris_flasub,minimumAverageDifference,5,4,2*2**omega + 1,13,2,12**omega,5,20,3**omega,13,3,12**omega,5,5,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_771.ll,polaris_flasub,numJewelsInStones,5,3,4,9,2,8**omega,3,14,1,9,2,8**omega,5,4,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_45.ll,polaris_flasub,jump,9,7,7*5**omega + 1,20,2,19**omega,7,32,2*4**omega + 1,20,2,19**omega,9,6,5*6**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_442.ll,polaris_flasub,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_442.ll,polaris_flasub,findDuplicates,4,3,2*2**omega + 1,7,2,6**omega,3,11,2**omega,7,2,6**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_1137.ll,polaris_flasub,tribonacci,5,3,4,13,2,12**omega,5,20,4,13,2,12**omega,5,4,4,-1,-1,-1,2,3,2
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_674.ll,polaris_flasub,findLengthOfLCIS,5,4,2*2**omega + 2,14,2,13**omega,5,19,3**omega + 1,14,2,13**omega,5,4,2*2**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_189.ll,polaris_flasub,rotate,5,3,2*3**omega + 1,9,2,8**omega,3,15,2**omega,9,2,8**omega,5,3,2*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_2270.ll,polaris_flasub,waysToSplitArray,5,3,3,11,2,10**omega,4,17,2**omega,11,2,10**omega,5,3,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flasub/leetcode_src_14.ll,polaris_flasub,findMaxConsecutiveOnes,7,4,3*5**omega + 1,16,2,15**omega,7,27,6**omega,16,2,15**omega,7,3,4*5**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_434.ll,polaris_bcfmba,countSegments,3,2,2,14,8,4*11**omega,13,8,4*10**omega,8,6,3*3**omega + 1,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/exercism_isogram_isogram.ll,polaris_bcfmba,is_isogram,5,4,2*2**omega + 1,24,16,144*14**omega,5,3,0,13,9,20*6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_136.ll,polaris_bcfmba,singleNumber,3,2,2,5,3,4,5,3,4,3,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_153.ll,polaris_bcfmba,findMin,3,2,2,16,10,8*11**omega,3,1,0,9,7,4*5**omega,-1,-1,-1,-1,-1,-1,1,0,1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_62.ll,polaris_bcfmba,uniquePaths,8,6,4*3**omega + 2,33,22,32*14**omega*7**(2*omega),3,1,0,17,7,12*14**omega + 2**omega + 48*28**omega + 4*4**omega + 48*56**omega + 12*7**omega + 4*8**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/numerical_methods_lagrange_theorem.ll,polaris_bcfmba,main,9,6,8*2**omega + 8,36,22,512*300**omega + 128*5**(2*omega) + 32*5**omega + 128*60**omega,31,22,320*4**omega + 160,27,12,768*105**omega + 96*15**omega + 192*21**omega + 24*3**omega + 384*35**omega + 48*5**omega + 96*7**omega + 12,-1,-1,-1,4,2,4,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/project_euler_problem_1_sol1.ll,polaris_bcfmba,main,3,1,2,10,8,8*5**omega,10,8,8*5**omega,7,8,4*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_2304.ll,polaris_bcfmba,minPathCost,10,9,4*6**omega + 2,69,27,8*51**omega + 256*561**omega,3,1,0,45,20,32*140**omega + 8*35**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_69.ll,polaris_bcfmba,mySqrt,4,3,3,23,13,24*15**omega,3,2,0,18,11,8*9**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_509.ll,polaris_bcfmba,fib,3,2,3,13,5,20,7,5,4,4,3,3,-1,-1,-1,-1,-1,-1,1,1,3
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_268.ll,polaris_bcfmba,missingNumber,3,2,2,10,8,4*7**omega,2,2,0,8,5,4*4**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_13.ll,polaris_bcfmba,romanToInt,3,3,3,15,13,16*10**omega,15,13,16*10**omega,10,8,12*5**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_201.ll,polaris_bcfmba,rangeBitwiseAnd,3,1,2,9,5,8*3**omega + 4,6,6,2,7,5,2*2**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/math_collatz.ll,polaris_bcfmba,main,4,2,4,17,8,96*6**omega + 16,14,10,32*3**omega + 16,12,8,16*3**omega + 8,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_7.ll,polaris_bcfmba,reverse,6,4,5,30,17,1328*15**omega,14,9,48,24,14,232*12**omega,-1,-1,-1,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_387.ll,polaris_bcfmba,firstUniqChar,6,3,6,18,10,48*35**omega + 12*7**omega,17,10,32*35**omega + 8*7**omega,10,4,2*2**omega + 2*3**omega + 4*6**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/project_euler_problem_3_sol2.ll,polaris_bcfmba,main,5,3,2*3**omega + 1,21,8,192*10**omega + 24,3,1,0,16,8,48*6**omega + 12,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/conversions_binary_to_hexadecimal.ll,polaris_bcfmba,main,3,2,2,9,6,8*5**omega,8,6,4*3**omega,8,6,8*4**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/project_euler_problem_1_sol3.ll,polaris_bcfmba,main,9,7,8,35,23,632*15**omega,34,23,624*15**omega,26,18,84*10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/conversions_decimal_to_binary.ll,polaris_bcfmba,main,7,5,6,25,15,512*20**omega + 128*5**omega + 8,14,11,8,14,10,8*3**omega + 16*6**omega + 2,-1,-1,-1,7,4,9,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_931.ll,polaris_bcfmba,minFallingPathSum,8,8,8*4**omega + 1,47,19,256*270**omega + 16*30**omega,21,13,256*9**omega + 16,31,11,1856*126**omega + 464*18**omega + 16*7**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_1189.ll,polaris_bcfmba,maxNumberOfBalloons,-1,-1,-1,51,20,32*340**omega,22,13,32,34,17,4*154**omega,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_4.ll,polaris_bcfmba,findMedianSortedArrays,11,5,24*2**omega + 6,46,18,480*12**omega + 15360*300**omega + 5760*60**omega,31,18,128,31,14,640*10**omega + 128*2**omega + 768*5**(2*omega) + 640*5**omega + 768*50**omega + 128,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/project_euler_problem_1_sol4.ll,polaris_bcfmba,main,7,3,4*5**omega + 1,21,13,2*20**omega,20,14,2*19**omega,17,10,2*15**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_344.ll,polaris_bcfmba,reverseString,3,2,2,12,8,8*7**omega,10,10,2*6**omega,7,5,2*2**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/project_euler_problem_2_so1.ll,polaris_bcfmba,main,3,2,2,11,8,2*10**omega,8,8,2*7**omega,8,5,3*5**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_1524.ll,polaris_bcfmba,numOfSubarrays,4,3,2*2**omega + 1,17,11,8*12**omega,17,11,8*12**omega,8,10,6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_1089.ll,polaris_bcfmba,duplicateZeros,6,5,3*3**omega + 1,25,17,16*75**omega,3,1,0,20,10,160*11**omega + 8*2**omega + 320*22**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/math_is_armstrong.ll,polaris_bcfmba,main,4,2,4,13,10,48*3**omega,9,12,8*3**omega,13,10,48*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_807.ll,polaris_bcfmba,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,49,20,16*435**omega,3,1,0,28,15,4*11**omega + 112*143**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_1653.ll,polaris_bcfmba,minimumDeletions,3,2,2,18,6,144*10**omega + 4,18,11,144*10**omega + 4,11,8,12*3**omega + 2,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_540.ll,polaris_bcfmba,singleNonDuplicate,4,2,2*2**omega + 1,21,11,4*18**omega,21,11,4*18**omega,15,10,13**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/project_euler_problem_7_sol2.ll,polaris_bcfmba,main,5,6,4**omega,33,17,128*26**omega,22,18,128*15**omega,22,15,16*19**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_1695.ll,polaris_bcfmba,maximumUniqueSubarray,5,3,2*3**omega + 1,19,13,8*14**omega,9,9,8,15,9,4*11**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_2256.ll,polaris_bcfmba,minimumAverageDifference,5,4,2*2**omega + 1,25,18,32*65**omega,20,18,16,17,16,2*36**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/sorting_counting_sort.ll,polaris_bcfmba,main,9,5,8*3**omega + 4,31,25,32*520**omega,16,11,0,20,16,40*105**omega + 8*15**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_771.ll,polaris_bcfmba,numJewelsInStones,5,3,4,19,14,16*7**(2*omega),12,9,0,13,10,4*20**omega + 2*5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_442.ll,polaris_bcfmba,cmpval,1,0,1,3,2,2,3,2,2,3,2,2,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_442.ll,polaris_bcfmba,findDuplicates,4,3,2*2**omega + 1,15,10,4*12**omega,4,4,0,12,8,2*9**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_1137.ll,polaris_bcfmba,tribonacci,5,3,4,27,15,128*5**omega + 56,8,7,8,17,11,16*3**omega + 9,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_674.ll,polaris_bcfmba,findLengthOfLCIS,5,4,2*2**omega + 2,28,13,896*17**omega + 12,28,14,896*17**omega + 12,21,13,28*11**omega + 6,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfmba/leetcode_src_189.ll,polaris_bcfmba,rotate,5,3,2*3**omega + 1,17,13,4*14**omega,15,15,2*12**omega,12,7,24*8**omega + 2,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_434.ll,hiraiki_subcff,countSegments,3,2,2,8,2,7**omega,4,12,3**omega,8,2,7**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/exercism_isogram_isogram.ll,hiraiki_subcff,is_isogram,5,4,2*2**omega + 1,12,2,11**omega,4,17,2*2**omega,12,4,11**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_169.ll,hiraiki_subcff,majorityElement,4,3,2*2**omega + 1,11,2,10**omega,4,14,3**omega,10,2,9**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_997.ll,hiraiki_subcff,findJudge,8,5,8*3**omega + 2,15,2,14**omega,6,20,2*3**omega,15,2,14**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_153.ll,hiraiki_subcff,findMin,3,2,2,7,2,6**omega,3,11,2**omega,7,2,6**omega,2,1,0,6,2,5**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_62.ll,hiraiki_subcff,uniquePaths,8,6,4*3**omega + 2,17,2,16**omega,5,26,2**omega,16,2,15**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/numerical_methods_lagrange_theorem.ll,hiraiki_subcff,main,9,6,8*2**omega + 8,19,2,18**omega,6,29,3**omega,19,3,18**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/project_euler_problem_1_sol1.ll,hiraiki_subcff,main,3,1,2,4,2,3**omega,2,6,1,4,3,3**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_2304.ll,hiraiki_subcff,minPathCost,10,9,4*6**omega + 2,34,2,33**omega,2,2,0,33,2,32**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_69.ll,hiraiki_subcff,mySqrt,4,3,3,11,2,10**omega,5,15,2*3**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_509.ll,hiraiki_subcff,fib,3,2,3,7,2,6**omega,4,8,0,7,2,6**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_268.ll,hiraiki_subcff,missingNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,2,1,0,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_13.ll,hiraiki_subcff,romanToInt,3,3,3,41,2,40**omega,23,29,22**omega,41,2,40**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_389.ll,hiraiki_subcff,findTheDifference,5,2,4,9,2,8**omega,3,14,1,9,2,8**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_201.ll,hiraiki_subcff,rangeBitwiseAnd,3,1,2,4,2,3**omega,2,6,1,4,3,3**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/math_collatz.ll,hiraiki_subcff,main,4,2,4,11,2,10**omega,4,18,2*2**omega,11,2,10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_7.ll,hiraiki_subcff,reverse,6,4,5,13,2,12**omega,8,19,7*3**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_387.ll,hiraiki_subcff,firstUniqChar,6,3,6,12,2,11**omega,4,17,2,12,2,11**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/project_euler_problem_3_sol2.ll,hiraiki_subcff,main,5,3,2*3**omega + 1,9,2,8**omega,4,12,2**omega,9,2,8**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/conversions_binary_to_hexadecimal.ll,hiraiki_subcff,main,3,2,2,4,2,3**omega,2,6,1,4,2,3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/project_euler_problem_1_sol3.ll,hiraiki_subcff,main,9,7,8,17,2,16**omega,8,24,7,17,2,16**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_42.ll,hiraiki_subcff,trap,5,3,4,24,2,23**omega,8,29,10**omega,24,2,23**omega,-1,-1,-1,4,2,3**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/conversions_decimal_to_binary.ll,hiraiki_subcff,main,7,5,6,14,2,13**omega,5,20,2,14,2,13**omega,2,1,0,13,2,12**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_283.ll,hiraiki_subcff,moveZeroes,6,3,4*2**omega + 2,11,2,10**omega,4,14,2**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_852.ll,hiraiki_subcff,peakIndexInMountainArray,6,4,4*3**omega + 1,13,2,12**omega,6,17,2*4**omega,12,2,11**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/project_euler_problem_1_sol4.ll,hiraiki_subcff,main,7,3,4*5**omega + 1,11,2,10**omega,5,17,4**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_344.ll,hiraiki_subcff,reverseString,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,2,1,0,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/project_euler_problem_2_so1.ll,hiraiki_subcff,main,3,2,2,6,2,5**omega,3,9,2**omega,6,2,5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_63.ll,hiraiki_subcff,uniquePathsWithObstacles,10,9,7*7**omega + 2,26,2,25**omega,3,20,2,26,3,25**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_1524.ll,hiraiki_subcff,numOfSubarrays,4,3,2*2**omega + 1,8,2,7**omega,2,3,0,8,2,7**omega,2,2,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_27.ll,hiraiki_subcff,removeElement,4,3,2*2**omega + 1,7,2,6**omega,3,12,2**omega,7,2,6**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_1089.ll,hiraiki_subcff,duplicateZeros,6,5,3*3**omega + 1,13,2,12**omega,5,17,3**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/math_is_armstrong.ll,hiraiki_subcff,main,4,2,4,7,2,6**omega,3,10,2,7,2,6**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_807.ll,hiraiki_subcff,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,26,2,25**omega,8,25,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_1653.ll,hiraiki_subcff,minimumDeletions,3,2,2,11,2,10**omega,4,14,2*2**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/math_large_factorials.ll,hiraiki_subcff,main,10,9,4*8**omega + 1,26,2,25**omega,8,32,7**omega,26,2,25**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_540.ll,hiraiki_subcff,singleNonDuplicate,4,2,2*2**omega + 1,13,2,12**omega,5,13,4**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/project_euler_problem_7_sol2.ll,hiraiki_subcff,main,5,6,4**omega,14,2,13**omega,14,2,13**omega,14,2,13**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_1695.ll,hiraiki_subcff,maximumUniqueSubarray,5,3,2*3**omega + 1,10,2,9**omega,4,18,3**omega,10,2,9**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_26.ll,hiraiki_subcff,removeDuplicates,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_2256.ll,hiraiki_subcff,minimumAverageDifference,5,4,2*2**omega + 1,13,2,12**omega,5,20,3**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_771.ll,hiraiki_subcff,numJewelsInStones,5,3,4,9,2,8**omega,3,14,1,9,2,8**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_45.ll,hiraiki_subcff,jump,9,7,7*5**omega + 1,20,2,19**omega,7,32,2*4**omega + 1,20,2,19**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_442.ll,hiraiki_subcff,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_442.ll,hiraiki_subcff,findDuplicates,4,3,2*2**omega + 1,7,2,6**omega,3,11,2**omega,7,2,6**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_1137.ll,hiraiki_subcff,tribonacci,5,3,4,13,2,12**omega,5,20,4,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_674.ll,hiraiki_subcff,findLengthOfLCIS,5,4,2*2**omega + 2,14,2,13**omega,5,19,3**omega + 1,14,2,13**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_189.ll,hiraiki_subcff,rotate,5,3,2*3**omega + 1,9,2,8**omega,3,15,2**omega,9,2,8**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_2270.ll,hiraiki_subcff,waysToSplitArray,5,3,3,11,2,10**omega,4,17,2**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subcff/leetcode_src_14.ll,hiraiki_subcff,findMaxConsecutiveOnes,7,4,3*5**omega + 1,16,2,15**omega,7,27,6**omega,16,2,15**omega,2,1,0,-1,-1,-1,4,4,3**omega
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_434.ll,polaris_flamba,countSegments,3,2,2,8,2,7**omega,4,12,3**omega,8,2,7**omega,4,2,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/exercism_isogram_isogram.ll,polaris_flamba,is_isogram,5,4,2*2**omega + 1,12,2,11**omega,4,17,2*2**omega,12,2,11**omega,6,3,3*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_136.ll,polaris_flamba,singleNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,3,2,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_169.ll,polaris_flamba,majorityElement,4,3,2*2**omega + 1,11,2,10**omega,4,14,3**omega,11,2,10**omega,5,3,3*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_997.ll,polaris_flamba,findJudge,8,5,8*3**omega + 2,15,2,14**omega,6,20,2*3**omega,15,2,14**omega,8,5,8*3**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_153.ll,polaris_flamba,findMin,3,2,2,7,2,6**omega,3,11,2**omega,7,2,6**omega,4,2,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_62.ll,polaris_flamba,uniquePaths,8,6,4*3**omega + 2,17,2,16**omega,5,26,2**omega,16,2,15**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/numerical_methods_lagrange_theorem.ll,polaris_flamba,main,9,6,8*2**omega + 8,19,2,18**omega,2,3,0,19,2,18**omega,9,6,8*2**omega + 8,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/project_euler_problem_1_sol1.ll,polaris_flamba,main,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,3,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_2304.ll,polaris_flamba,minPathCost,10,9,4*6**omega + 2,34,2,33**omega,8,31,7**omega,34,2,33**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_69.ll,polaris_flamba,mySqrt,4,3,3,11,2,10**omega,5,15,2*3**omega,10,2,9**omega,6,4,5*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_509.ll,polaris_flamba,fib,3,2,3,7,2,6**omega,3,8,3,6,2,5**omega,3,1,3,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_268.ll,polaris_flamba,missingNumber,3,2,2,5,2,4**omega,2,9,1,5,2,4**omega,3,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_13.ll,polaris_flamba,romanToInt,3,3,3,29,3,2*28**omega,2,13,2,29,3,2*28**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_389.ll,polaris_flamba,findTheDifference,5,2,4,9,2,8**omega,3,14,1,9,2,8**omega,5,2,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_201.ll,polaris_flamba,rangeBitwiseAnd,3,1,2,4,2,3**omega,2,6,1,4,2,3**omega,3,1,2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/math_collatz.ll,polaris_flamba,main,4,2,4,11,2,10**omega,4,18,2*2**omega,11,2,10**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_7.ll,polaris_flamba,reverse,6,4,5,13,2,12**omega,8,19,7*3**omega,13,2,12**omega,6,5,5,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_387.ll,polaris_flamba,firstUniqChar,6,3,6,12,2,11**omega,4,17,2,12,2,11**omega,6,3,6,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/project_euler_problem_3_sol2.ll,polaris_flamba,main,5,3,2*3**omega + 1,9,2,8**omega,4,12,2**omega,9,2,8**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/conversions_binary_to_hexadecimal.ll,polaris_flamba,main,3,2,2,4,2,3**omega,2,6,1,4,2,3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/project_euler_problem_1_sol3.ll,polaris_flamba,main,9,7,8,17,2,16**omega,8,24,7,17,2,16**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_42.ll,polaris_flamba,trap,5,3,4,24,2,23**omega,8,29,10**omega,24,2,23**omega,-1,-1,-1,4,2,3**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/conversions_decimal_to_binary.ll,polaris_flamba,main,7,5,6,14,2,13**omega,5,20,2,14,2,13**omega,7,4,9,13,2,12**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_283.ll,polaris_flamba,moveZeroes,6,3,4*2**omega + 2,11,2,10**omega,4,14,2**omega,11,2,10**omega,6,3,4*2**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_852.ll,polaris_flamba,peakIndexInMountainArray,6,4,4*3**omega + 1,13,2,12**omega,6,17,2*4**omega,13,2,12**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_931.ll,polaris_flamba,minFallingPathSum,8,8,8*4**omega + 1,26,2,25**omega,9,22,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_1189.ll,polaris_flamba,maxNumberOfBalloons,-1,-1,-1,25,2,24**omega,9,20,12**omega,25,2,24**omega,5,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_4.ll,polaris_flamba,findMedianSortedArrays,11,5,24*2**omega + 6,24,2,23**omega,10,20,3*12**omega,24,2,23**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/project_euler_problem_1_sol4.ll,polaris_flamba,main,7,3,4*5**omega + 1,11,2,10**omega,5,17,4**omega,11,2,10**omega,7,3,4*5**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/project_euler_problem_2_so1.ll,polaris_flamba,main,3,2,2,6,2,5**omega,3,9,2**omega,6,2,5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_63.ll,polaris_flamba,uniquePathsWithObstacles,10,9,7*7**omega + 2,26,2,25**omega,2,5,0,26,3,25**omega,10,9,7*7**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_1524.ll,polaris_flamba,numOfSubarrays,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,4,2,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_27.ll,polaris_flamba,removeElement,4,3,2*2**omega + 1,7,2,6**omega,3,12,2**omega,7,2,6**omega,4,3,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_1089.ll,polaris_flamba,duplicateZeros,6,5,3*3**omega + 1,13,2,12**omega,3,9,0,13,2,12**omega,6,5,3*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/math_is_armstrong.ll,polaris_flamba,main,4,2,4,7,2,6**omega,3,10,2,7,2,6**omega,4,2,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_807.ll,polaris_flamba,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,26,2,25**omega,8,25,12**omega,26,2,25**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_1653.ll,polaris_flamba,minimumDeletions,3,2,2,11,2,10**omega,4,14,2*2**omega,11,2,10**omega,4,2,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/math_large_factorials.ll,polaris_flamba,main,10,9,4*8**omega + 1,26,2,25**omega,8,32,7**omega,26,2,25**omega,10,8,4*8**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_540.ll,polaris_flamba,singleNonDuplicate,4,2,2*2**omega + 1,13,2,12**omega,5,13,4**omega,13,2,12**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/project_euler_problem_7_sol2.ll,polaris_flamba,main,5,6,4**omega,14,2,13**omega,5,17,4**omega,14,2,13**omega,6,7,2*5**omega,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_1695.ll,polaris_flamba,maximumUniqueSubarray,5,3,2*3**omega + 1,10,2,9**omega,9,2,8**omega,10,2,9**omega,5,2,2*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_26.ll,polaris_flamba,removeDuplicates,4,3,2*2**omega + 1,8,2,7**omega,3,14,2**omega,8,2,7**omega,-1,-1,-1,-1,-1,-1,3,3,2**omega
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_2256.ll,polaris_flamba,minimumAverageDifference,5,4,2*2**omega + 1,13,2,12**omega,5,20,3**omega,13,2,12**omega,5,5,2*2**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_771.ll,polaris_flamba,numJewelsInStones,5,3,4,9,2,8**omega,3,14,1,9,2,8**omega,5,4,4,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_45.ll,polaris_flamba,jump,9,7,7*5**omega + 1,20,2,19**omega,7,32,2*4**omega + 1,20,2,19**omega,9,6,5*6**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_442.ll,polaris_flamba,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_442.ll,polaris_flamba,findDuplicates,4,3,2*2**omega + 1,7,2,6**omega,3,11,2**omega,7,2,6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_1137.ll,polaris_flamba,tribonacci,5,3,4,13,2,12**omega,5,20,4,13,2,12**omega,5,4,4,-1,-1,-1,2,3,4
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_674.ll,polaris_flamba,findLengthOfLCIS,5,4,2*2**omega + 2,14,2,13**omega,5,19,3**omega + 1,14,2,13**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_189.ll,polaris_flamba,rotate,5,3,2*3**omega + 1,9,2,8**omega,3,15,2**omega,9,2,8**omega,5,3,2*3**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_2270.ll,polaris_flamba,waysToSplitArray,5,3,3,11,2,10**omega,4,17,2**omega,10,2,9**omega,6,4,4*2**omega + 2,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_flamba/leetcode_src_14.ll,polaris_flamba,findMaxConsecutiveOnes,7,4,3*5**omega + 1,16,2,15**omega,7,27,6**omega,16,2,15**omega,7,3,4*5**omega + 1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_434.ll,polaris_bcfsub,countSegments,3,2,2,16,9,4*13**omega,15,9,4*12**omega,6,6,4**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/exercism_isogram_isogram.ll,polaris_bcfsub,is_isogram,5,4,2*2**omega + 1,20,15,20*14**omega,20,15,20*14**omega,11,8,5*7**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_136.ll,polaris_bcfsub,singleNumber,3,2,2,9,7,8*5**omega,9,7,8*5**omega,5,6,2*2**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_169.ll,polaris_bcfsub,majorityElement,4,3,2*2**omega + 1,19,9,2*18**omega,4,4,2,13,8,2*10**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_997.ll,polaris_bcfsub,findJudge,8,5,8*3**omega + 2,25,18,80*77**omega,22,18,80*42**omega,16,13,10*21**omega + 3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_153.ll,polaris_bcfsub,findMin,3,2,2,11,10,4*8**omega,11,10,4*8**omega,4,5,3**omega,-1,-1,-1,-1,-1,-1,3,3,2**omega
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_62.ll,polaris_bcfsub,uniquePaths,8,6,4*3**omega + 2,26,18,8*12**omega + 64*120**omega + 16*24**omega + 32*60**omega,25,18,8*12**omega + 16*24**omega + 16*48**omega + 32*96**omega,17,15,16*28**omega + 8*7**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/numerical_methods_lagrange_theorem.ll,polaris_bcfsub,main,9,6,8*2**omega + 8,27,14,64*20**omega + 768*200**omega + 16*5**omega + 192*50**omega,10,4,0,2,2,3,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/project_euler_problem_1_sol1.ll,polaris_bcfsub,main,3,1,2,7,6,2*5**omega,7,6,2*5**omega,4,4,2**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_69.ll,polaris_bcfsub,mySqrt,4,3,3,17,11,32*10**omega,16,10,32,8,8,2*6**omega,-1,-1,-1,-1,-1,-1,4,4,2*2**omega
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_509.ll,polaris_bcfsub,fib,3,2,3,12,6,24,10,6,16,7,5,4,-1,-1,-1,-1,-1,-1,1,2,3
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_268.ll,polaris_bcfsub,missingNumber,3,2,2,10,8,4*5**omega,3,1,0,7,5,4*4**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_13.ll,polaris_bcfsub,romanToInt,3,3,3,9,5,5*4**omega + 2,9,8,5*4**omega + 2,4,4,2*2**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_201.ll,polaris_bcfsub,rangeBitwiseAnd,3,1,2,7,6,4*5**omega,6,6,4,4,3,2**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/math_collatz.ll,polaris_bcfsub,main,4,2,4,16,10,24*7**omega,14,10,12,9,5,16*4**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_7.ll,polaris_bcfsub,reverse,6,4,5,24,13,184*12**omega,8,8,12,18,11,30*9**omega + 1,-1,-1,-1,-1,-1,-1,3,3,2
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_387.ll,polaris_bcfsub,firstUniqChar,6,3,6,19,12,48*30**omega,18,13,48*24**omega,11,5,6*2**omega + 4*3**omega + 12*6**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/project_euler_problem_7_sol.ll,polaris_bcfsub,main,6,4,4*4**omega,17,15,16*9**omega + 4,5,5,4,13,11,14*6**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/project_euler_problem_3_sol2.ll,polaris_bcfsub,main,5,3,2*3**omega + 1,14,6,48*6**omega + 12,12,10,16*6**omega + 4,6,5,2*3**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/conversions_binary_to_hexadecimal.ll,polaris_bcfsub,main,3,2,2,7,6,4*4**omega,7,6,4*4**omega,3,2,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/project_euler_problem_1_sol3.ll,polaris_bcfsub,main,9,7,8,24,19,72*11**omega,9,9,4,13,13,14*4**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_283.ll,polaris_bcfsub,moveZeroes,6,3,4*2**omega + 2,16,10,8*14**omega + 4*7**omega,16,10,8*14**omega + 4*7**omega,8,4,4*3**omega + 2,-1,-1,-1,-1,-1,-1,4,3,2**omega
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_852.ll,polaris_bcfsub,peakIndexInMountainArray,6,4,4*3**omega + 1,22,9,162*15**omega + 2,17,14,34*10**omega + 2,9,6,8*5**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_931.ll,polaris_bcfsub,minFallingPathSum,8,8,8*4**omega + 1,43,13,4*11**omega + 4904*297**omega,2,2,0,18,11,16*13**omega + 2**omega + 16*26**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_1189.ll,polaris_bcfsub,maxNumberOfBalloons,-1,-1,-1,47,14,8*320**omega,37,18,8*19**omega,20,13,2*2**omega + 26*32**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_4.ll,polaris_bcfsub,findMedianSortedArrays,11,5,24*2**omega + 6,39,19,160*11**omega + 640*22**omega + 320*33**omega + 1280*66**omega,40,16,80*11**omega + 320*22**omega + 160*33**omega + 640*66**omega,22,10,30*2**omega + 30*4**omega + 60*8**omega + 15,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/project_euler_problem_1_sol4.ll,polaris_bcfsub,main,7,3,4*5**omega + 1,15,9,11*11**omega + 1,13,14,4*9**omega + 1,8,5,6*6**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_344.ll,polaris_bcfsub,reverseString,3,2,2,7,5,4*4**omega + 1,2,2,0,4,3,2,-1,-1,-1,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/project_euler_problem_2_so1.ll,polaris_bcfsub,main,3,2,2,7,8,2*5**omega,7,8,2*5**omega,5,3,2*3**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_63.ll,polaris_bcfsub,uniquePathsWithObstacles,10,9,7*7**omega + 2,34,24,31**omega + 1,24,29,21**omega + 1,18,16,16**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_1524.ll,polaris_bcfsub,numOfSubarrays,4,3,2*2**omega + 1,8,7,2*7**omega,8,7,2*7**omega,1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_27.ll,polaris_bcfsub,removeElement,4,3,2*2**omega + 1,10,5,16*4**omega + 4,9,6,8*4**omega + 2,5,3,4*2**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_1089.ll,polaris_bcfsub,duplicateZeros,6,5,3*3**omega + 1,23,16,8*13**omega + 16*52**omega,11,7,0,10,11,10**omega + 5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/math_is_armstrong.ll,polaris_bcfsub,main,4,2,4,12,9,24*3**omega,10,11,8*3**omega,3,4,2**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_807.ll,polaris_bcfsub,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,40,19,16*288**omega,40,19,16*288**omega,22,13,2*78**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_1653.ll,polaris_bcfsub,minimumDeletions,3,2,2,18,9,16*11**omega,17,9,16*9**omega,6,6,2*2**omega,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/project_euler_problem_7_sol2.ll,polaris_bcfsub,main,5,6,4**omega,23,15,16*19**omega,22,16,16*18**omega,15,10,16*12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_1695.ll,polaris_bcfsub,maximumUniqueSubarray,5,3,2*3**omega + 1,16,15,2*14**omega,8,10,2,11,7,8*8**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_26.ll,polaris_bcfsub,removeDuplicates,4,3,2*2**omega + 1,9,6,6*7**omega + 1,9,6,6*7**omega + 1,4,3,2*2**omega + 1,1,0,1,-1,-1,-1,3,3,2*2**omega + 1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_2256.ll,polaris_bcfsub,minimumAverageDifference,5,4,2*2**omega + 1,26,16,16*14**omega + 64*70**omega,25,17,8*14**omega + 32*70**omega,16,10,32*28**omega + 4*4**omega + 16*7**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/sorting_counting_sort.ll,polaris_bcfsub,main,9,5,8*3**omega + 4,34,20,64*28**omega + 3584*392**omega,4,3,0,18,11,40*16**omega + 4*2**omega + 80*48**omega + 8*6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_771.ll,polaris_bcfsub,numJewelsInStones,5,3,4,15,11,16*12**omega + 8*6**omega,9,6,0,6,4,4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_45.ll,polaris_bcfsub,jump,9,7,7*5**omega + 1,30,14,16*19**omega + 2,13,12,8*5**omega + 2,16,9,7*11**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_442.ll,polaris_bcfsub,cmpval,1,0,1,3,2,2,3,1,0,2,1,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_442.ll,polaris_bcfsub,findDuplicates,4,3,2*2**omega + 1,8,8,2*5**omega,8,8,2*5**omega,4,3,2*2**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_1137.ll,polaris_bcfsub,tribonacci,5,3,4,16,10,32,16,10,32,9,5,5,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_674.ll,polaris_bcfsub,findLengthOfLCIS,5,4,2*2**omega + 2,23,10,256*12**omega + 24,22,12,192*11**omega + 24,14,8,12*7**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_189.ll,polaris_bcfsub,rotate,5,3,2*3**omega + 1,12,6,4*8**omega + 2,11,12,2*7**omega + 2,6,4,2*4**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_2270.ll,polaris_bcfsub,waysToSplitArray,5,3,3,21,16,16*66**omega,20,17,8*66**omega,8,8,12**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/polaris_bcfsub/leetcode_src_14.ll,polaris_bcfsub,findMaxConsecutiveOnes,7,4,3*5**omega + 1,29,23,4*26**omega,3,1,0,17,6,12*14**omega + 1,-1,-1,-1,-1,-1,-1,4,4,3**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_434.ll,hiraiki_bcfcff,countSegments,3,2,2,21,2,20**omega,9,31,12**omega,21,2,20**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/exercism_isogram_isogram.ll,hiraiki_bcfcff,is_isogram,5,4,2*2**omega + 1,37,2,36**omega,10,55,2*7**omega,37,2,36**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_136.ll,hiraiki_bcfcff,singleNumber,3,2,2,21,2,20**omega,5,34,0,21,2,20**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_169.ll,hiraiki_bcfcff,majorityElement,4,3,2*2**omega + 1,23,2,22**omega,6,23,5**omega,22,2,21**omega,2,1,0,-1,-1,-1,4,3,3*3**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_997.ll,hiraiki_bcfcff,findJudge,8,5,8*3**omega + 2,52,3,51**omega,2,2,0,51,3,50**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_153.ll,hiraiki_bcfcff,findMin,3,2,2,26,2,25**omega,8,36,7**omega,26,2,25**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_62.ll,hiraiki_bcfcff,uniquePaths,8,6,4*3**omega + 2,51,3,50**omega,12,20,5*3**omega,50,3,49**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/numerical_methods_lagrange_theorem.ll,hiraiki_bcfcff,main,9,6,8*2**omega + 8,74,3,73**omega,2,2,0,74,4,73**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/project_euler_problem_1_sol1.ll,hiraiki_bcfcff,main,3,1,2,11,2,10**omega,3,20,1,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_69.ll,hiraiki_bcfcff,mySqrt,4,3,3,42,2,41**omega,12,51,9**omega,42,2,41**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_509.ll,hiraiki_bcfcff,fib,3,2,3,19,2,18**omega,6,20,2*2**omega + 1,19,2,18**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_268.ll,hiraiki_bcfcff,missingNumber,3,2,2,12,2,11**omega,3,23,2**omega,11,2,10**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_13.ll,hiraiki_bcfcff,romanToInt,3,3,3,93,3,92**omega,2,2,0,93,3,92**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_389.ll,hiraiki_bcfcff,findTheDifference,5,2,4,27,2,26**omega,7,37,6**omega,26,4,25**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_201.ll,hiraiki_bcfcff,rangeBitwiseAnd,3,1,2,14,2,13**omega,4,26,2**omega,13,2,12**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/math_collatz.ll,hiraiki_bcfcff,main,4,2,4,35,2,34**omega,11,35,2*5**omega,35,2,34**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_7.ll,hiraiki_bcfcff,reverse,6,4,5,34,2,33**omega,17,47,7*10**omega,32,2,31**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_387.ll,hiraiki_bcfcff,firstUniqChar,6,3,6,37,2,36**omega,7,37,2**omega,37,2,36**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/project_euler_problem_7_sol.ll,hiraiki_bcfcff,main,6,4,4*4**omega,41,2,40**omega,19,54,7*33**omega,41,2,40**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/project_euler_problem_3_sol2.ll,hiraiki_bcfcff,main,5,3,2*3**omega + 1,28,2,27**omega,11,33,6**omega,28,2,27**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/conversions_binary_to_hexadecimal.ll,hiraiki_bcfcff,main,3,2,2,17,2,16**omega,4,26,3**omega,17,2,16**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_283.ll,hiraiki_bcfcff,moveZeroes,6,3,4*2**omega + 2,33,2,32**omega,8,40,8**omega,33,2,32**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_852.ll,hiraiki_bcfcff,peakIndexInMountainArray,6,4,4*3**omega + 1,38,2,37**omega,13,54,2*11**omega,37,2,36**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_1189.ll,hiraiki_bcfcff,maxNumberOfBalloons,-1,-1,-1,71,3,70**omega,2,4,0,70,3,69**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_1189.ll,hiraiki_bcfcff,main,-1,-1,-1,5,2,4**omega,1,8,1,5,2,4**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/project_euler_problem_1_sol4.ll,hiraiki_bcfcff,main,7,3,4*5**omega + 1,32,2,31**omega,11,52,10**omega,30,2,29**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_344.ll,hiraiki_bcfcff,reverseString,3,2,2,11,2,10**omega,4,14,2**omega,10,2,9**omega,2,1,0,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/project_euler_problem_2_so1.ll,hiraiki_bcfcff,main,3,2,2,21,2,20**omega,8,26,6**omega,21,2,20**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_1524.ll,hiraiki_bcfcff,numOfSubarrays,4,3,2*2**omega + 1,27,2,26**omega,7,36,5**omega,27,2,26**omega,2,1,0,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_27.ll,hiraiki_bcfcff,removeElement,4,3,2*2**omega + 1,26,2,25**omega,6,38,4**omega,26,2,25**omega,2,1,0,-1,-1,-1,3,3,2**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_1089.ll,hiraiki_bcfcff,duplicateZeros,6,5,3*3**omega + 1,32,2,31**omega,8,50,6**omega,32,2,31**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/math_is_armstrong.ll,hiraiki_bcfcff,main,4,2,4,23,2,22**omega,5,37,2*2**omega,23,2,22**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_807.ll,hiraiki_bcfcff,maxIncreaseKeepingSkyline,6,7,2**(2*omega) + 1,77,3,76**omega,77,3,76**omega,77,3,76**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_1653.ll,hiraiki_bcfcff,minimumDeletions,3,2,2,42,2,41**omega,13,44,24**omega,42,2,41**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_540.ll,hiraiki_bcfcff,singleNonDuplicate,4,2,2*2**omega + 1,37,2,36**omega,6,29,5**omega,37,2,36**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/project_euler_problem_7_sol2.ll,hiraiki_bcfcff,main,5,6,4**omega,39,2,38**omega,9,47,7**omega,39,2,38**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_1695.ll,hiraiki_bcfcff,maximumUniqueSubarray,5,3,2*3**omega + 1,28,2,27**omega,10,35,8**omega,28,2,27**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_26.ll,hiraiki_bcfcff,removeDuplicates,4,3,2*2**omega + 1,27,2,26**omega,2,5,0,27,2,26**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_2256.ll,hiraiki_bcfcff,minimumAverageDifference,5,4,2*2**omega + 1,31,2,30**omega,10,43,18**omega,31,2,30**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/sorting_counting_sort.ll,hiraiki_bcfcff,main,9,5,8*3**omega + 4,59,3,58**omega,2,3,0,60,3,59**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_771.ll,hiraiki_bcfcff,numJewelsInStones,5,3,4,34,2,33**omega,8,46,2**(2*omega),34,2,33**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_45.ll,hiraiki_bcfcff,jump,9,7,7*5**omega + 1,67,3,66**omega,2,6,0,67,2,66**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_442.ll,hiraiki_bcfcff,cmpval,1,0,1,5,2,4**omega,1,8,1,5,2,4**omega,2,1,0,3,2,2**omega,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_442.ll,hiraiki_bcfcff,findDuplicates,4,3,2*2**omega + 1,23,2,22**omega,23,2,22**omega,23,2,22**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_1137.ll,hiraiki_bcfcff,tribonacci,5,3,4,40,2,39**omega,14,49,2**omega + 3,40,2,39**omega,2,1,0,-1,-1,-1,5,5,4
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_674.ll,hiraiki_bcfcff,findLengthOfLCIS,5,4,2*2**omega + 2,43,2,42**omega,2,2,0,42,2,41**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_189.ll,hiraiki_bcfcff,rotate,5,3,2*3**omega + 1,33,2,32**omega,7,44,6**omega,33,2,32**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_2270.ll,hiraiki_bcfcff,waysToSplitArray,5,3,3,39,2,38**omega,12,50,20**omega,37,2,36**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_bcfcff/leetcode_src_14.ll,hiraiki_bcfcff,findMaxConsecutiveOnes,7,4,3*5**omega + 1,59,3,58**omega,2,2,0,59,3,58**omega,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/exercism_isogram_isogram.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,is_isogram,5,4,2*2**omega + 1,4,3,2*3**omega,4,3,2*3**omega,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/leetcode_src_153.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,findMin,3,2,2,4,3,2*3**omega,2,3,1,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/project_euler_problem_1_sol1.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,main,3,1,2,4,3,2*3**omega,2,3,1,2,2,1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/conversions_decimal_to_binary.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,main,7,5,6,4,3,2*3**omega,3,3,2,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/project_euler_problem_2_so1.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,main,3,2,2,4,3,2*3**omega,3,3,1,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/leetcode_src_1524.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,numOfSubarrays,4,3,2*2**omega + 1,4,3,2*3**omega,2,3,1,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/math_is_armstrong.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,main,4,2,4,4,3,2*3**omega,3,3,2,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/leetcode_src_26.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,removeDuplicates,4,3,2*2**omega + 1,4,3,2*3**omega,3,3,2,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/tigress_Flatten_indirect_FlattenImplicitFlowNext/leetcode_src_1137.ll,tigress_Flatten_indirect_FlattenImplicitFlowNext,tribonacci,5,3,4,4,3,2*3**omega,3,3,2,4,3,2*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_434.ll,hiraiki_subbcf,countSegments,3,2,2,13,5,96*8**omega + 4,12,8,64*7**omega + 4,13,5,96*8**omega + 4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/exercism_isogram_isogram.ll,hiraiki_subbcf,is_isogram,5,4,2*2**omega + 1,13,8,12*8**omega + 1,13,11,12*8**omega + 1,1,1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_136.ll,hiraiki_subbcf,singleNumber,3,2,2,5,5,2*3**omega,5,5,2*3**omega,6,5,4*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_169.ll,hiraiki_subbcf,majorityElement,4,3,2*2**omega + 1,12,9,10*8**omega + 2,12,9,10*8**omega + 2,10,9,6*6**omega + 2,-1,-1,-1,-1,-1,-1,4,4,3**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_997.ll,hiraiki_subbcf,findJudge,8,5,8*3**omega + 2,19,16,24*24**omega + 12*8**omega,17,15,24*15**omega + 12*5**omega,19,16,24*24**omega + 12*8**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_153.ll,hiraiki_subbcf,findMin,3,2,2,8,5,4*6**omega + 1,7,5,4*6**omega,7,5,4*6**omega,-1,-1,-1,5,3,2*3**omega + 1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_62.ll,hiraiki_subbcf,uniquePaths,8,6,4*3**omega + 2,17,13,2*14**omega + 4*28**omega + 8*56**omega + 7**omega,17,13,2*14**omega + 4*28**omega + 8*56**omega + 7**omega,15,12,2*12**omega + 2*18**omega + 4*6**(2*omega) + 6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/numerical_methods_lagrange_theorem.ll,hiraiki_subbcf,main,9,6,8*2**omega + 8,11,7,16*2**omega + 12,7,5,6,11,7,28,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/project_euler_problem_1_sol1.ll,hiraiki_subbcf,main,3,1,2,4,5,2*2**omega,4,5,2*2**omega,3,4,1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_2304.ll,hiraiki_subbcf,minPathCost,10,9,4*6**omega + 2,32,15,48*126**omega + 2*6**omega,12,13,2*6**omega,32,15,48*126**omega + 2*6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_69.ll,hiraiki_subbcf,mySqrt,4,3,3,15,10,22*6**omega + 2,15,10,22*6**omega + 2,15,10,22*6**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_509.ll,hiraiki_subbcf,fib,3,2,3,8,6,10,6,5,6,8,6,10,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_268.ll,hiraiki_subbcf,missingNumber,3,2,2,7,6,4*4**omega,7,6,4*4**omega,7,6,4*4**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_13.ll,hiraiki_subbcf,romanToInt,3,3,3,5,7,4*2**omega,5,7,4*2**omega,4,6,4*2**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_389.ll,hiraiki_subbcf,findTheDifference,5,2,4,9,7,2*3**(2*omega) + 3**omega,9,9,2*3**(2*omega) + 3**omega,1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_201.ll,hiraiki_subbcf,rangeBitwiseAnd,3,1,2,5,3,4,5,3,4,5,3,4,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/math_collatz.ll,hiraiki_subbcf,main,4,2,4,12,6,36*6**omega + 6,12,7,36*6**omega + 6,2,2,3,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_7.ll,hiraiki_subbcf,reverse,6,4,5,18,11,24*7**omega + 2,10,11,5,19,12,19*7**omega + 2,-1,-1,-1,-1,-1,-1,2,2,1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/project_euler_problem_3_sol2.ll,hiraiki_subbcf,main,5,3,2*3**omega + 1,13,7,6*6**omega + 6,7,7,2*3**omega + 2,13,9,6*6**omega + 6,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/conversions_binary_to_hexadecimal.ll,hiraiki_subbcf,main,3,2,2,5,4,2**omega + 1,5,5,2**omega + 1,5,4,2**omega + 1,2,1,0,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/project_euler_problem_1_sol3.ll,hiraiki_subbcf,main,9,7,8,21,6,24*7**omega + 1,21,14,24*7**omega + 1,19,6,20*5**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_42.ll,hiraiki_subbcf,trap,5,3,4,9,7,2*3**(2*omega) + 3**omega,9,7,2*3**(2*omega) + 3**omega,9,7,2*3**(2*omega) + 3**omega,-1,-1,-1,2,2,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_283.ll,hiraiki_subbcf,moveZeroes,6,3,4*2**omega + 2,10,5,2*2**omega + 4*4**omega + 8*8**omega + 1,12,10,4*4**omega + 4*8**omega + 1,9,6,8*4**omega + 2,-1,-1,-1,-1,-1,-1,5,3,2*2**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_852.ll,hiraiki_subbcf,peakIndexInMountainArray,6,4,4*3**omega + 1,13,11,4*7**omega,13,11,4*7**omega,13,11,4*7**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_931.ll,hiraiki_subbcf,minFallingPathSum,8,8,8*4**omega + 1,23,7,52*14**omega + 8*4**omega + 208*56**omega + 2,22,12,36*13**omega + 8*4**omega + 144*52**omega + 2,22,7,26*13**omega + 8*4**omega + 104*52**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_1189.ll,hiraiki_subbcf,maxNumberOfBalloons,-1,-1,-1,17,11,7*45**omega + 5**omega,8,7,3*4**omega + 1,16,11,6*40**omega + 5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_4.ll,hiraiki_subbcf,findMedianSortedArrays,11,5,24*2**omega + 6,17,6,20*2**omega + 40*3**omega + 40*6**omega + 20,17,6,20*2**omega + 40*3**omega + 40*6**omega + 20,17,6,20*2**omega + 40*3**omega + 40*6**omega + 20,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/project_euler_problem_1_sol4.ll,hiraiki_subbcf,main,7,3,4*5**omega + 1,9,6,4*7**omega + 1,8,11,2*6**omega + 1,9,6,4*7**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_344.ll,hiraiki_subbcf,reverseString,3,2,2,5,2,2*3**omega + 1,5,4,2*3**omega + 1,5,6,2*3**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/project_euler_problem_2_so1.ll,hiraiki_subbcf,main,3,2,2,5,5,2*2**omega + 2,5,5,2*2**omega + 2,5,5,2*2**omega + 2,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_63.ll,hiraiki_subbcf,uniquePathsWithObstacles,10,9,7*7**omega + 2,27,20,2*24**omega + 2,21,26,2*18**omega + 2,27,20,2*24**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_1524.ll,hiraiki_subbcf,numOfSubarrays,4,3,2*2**omega + 1,8,3,4*5**omega + 1,8,4,4*5**omega + 1,2,3,2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_27.ll,hiraiki_subbcf,removeElement,4,3,2*2**omega + 1,5,4,3*3**omega + 1,5,4,3*3**omega + 1,5,4,3*3**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_1089.ll,hiraiki_subbcf,duplicateZeros,6,5,3*3**omega + 1,14,10,4*32**omega,14,12,4*32**omega,14,10,4*32**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/math_is_armstrong.ll,hiraiki_subbcf,main,4,2,4,5,3,6,4,4,3,2,2,3,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_1653.ll,hiraiki_subbcf,minimumDeletions,3,2,2,9,6,8*5**omega + 1,9,6,8*5**omega + 1,8,5,4*4**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_540.ll,hiraiki_subbcf,singleNonDuplicate,4,2,2*2**omega + 1,8,5,5*6**omega + 1,8,5,5*6**omega + 1,7,5,4*5**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_1695.ll,hiraiki_subbcf,maximumUniqueSubarray,5,3,2*3**omega + 1,17,10,72*12**omega + 2,17,10,72*12**omega + 2,17,10,72*12**omega + 2,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_26.ll,hiraiki_subbcf,removeDuplicates,4,3,2*2**omega + 1,10,10,2*6**omega,10,10,2*6**omega,9,10,2*5**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_2256.ll,hiraiki_subbcf,minimumAverageDifference,5,4,2*2**omega + 1,16,16,48*21**omega + 8*3**omega,16,16,48*21**omega + 8*3**omega,16,16,48*21**omega + 8*3**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/sorting_counting_sort.ll,hiraiki_subbcf,main,9,5,8*3**omega + 4,16,12,24*24**omega + 8*6**omega,14,12,24*4**(2*omega) + 8*4**omega,16,12,24*24**omega + 8*6**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_45.ll,hiraiki_subbcf,jump,9,7,7*5**omega + 1,20,12,4*14**omega + 1,6,6,3,20,11,4*14**omega + 1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_442.ll,hiraiki_subbcf,cmpval,1,0,1,1,0,1,1,0,1,1,0,1,-1,-1,-1,1,0,1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_442.ll,hiraiki_subbcf,findDuplicates,4,3,2*2**omega + 1,9,7,2*7**omega,9,7,2*7**omega,9,7,2*7**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_1137.ll,hiraiki_subbcf,tribonacci,5,3,4,13,10,4**omega + 4,6,5,3,13,10,4**omega + 4,-1,-1,-1,-1,-1,-1,5,5,4
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_674.ll,hiraiki_subbcf,findLengthOfLCIS,5,4,2*2**omega + 2,11,7,10*5**omega + 3,10,6,6*4**omega + 3,10,8,6*4**omega + 3,-1,-1,-1,-1,-1,-1,5,6,3**omega + 2
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_189.ll,hiraiki_subbcf,rotate,5,3,2*3**omega + 1,9,9,7**omega + 1,9,9,7**omega + 1,9,9,7**omega + 1,1,0,1,-1,-1,-1,-1,-1,-1
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_2270.ll,hiraiki_subbcf,waysToSplitArray,5,3,3,16,13,32*30**omega,16,13,32*30**omega,15,13,32*24**omega,-1,-1,-1,-1,-1,-1,4,5,2**omega
+/root/project/analysis/output/TheAlgorithms/hiraiki_subbcf/leetcode_src_14.ll,hiraiki_subbcf,findMaxConsecutiveOnes,7,4,3*5**omega + 1,17,6,2*15**omega,16,17,2*14**omega,17,6,2*15**omega,-1,-1,-1,-1,-1,-1,-1,-1,-1

@@ -1,0 +1,156 @@
+; ModuleID = "/root/project/analysis/output/ablation/polaris_bcf/project_euler_problem_1_sol1.ll"
+target triple = "unknown-unknown-unknown"
+target datalayout = ""
+%"timespec" = type {i64, i32}
+%"type_0" = type {i32, i32, i32, i32}
+%"timespec.0" = type {i64, i32}
+%"timespec.1" = type {i64, i32}
+%"timespec.2" = type {i64, i32}
+@"global_var_4038" = global i64 0
+@"global_var_3ff8" = global i64 0
+@"global_var_2004" = constant [38 x i8] c"Enter number of times you want to try\00"
+@"global_var_202a" = constant [3 x i8] c"%d\00"
+@"global_var_202d" = constant [22 x i8] c"Enter the value of N \00"
+@"global_var_2043" = constant [5 x i8] c"%lld\00"
+@"global_var_2048" = constant [6 x i8] c"%lld\0a\00"
+@"0" = internal global i32 undef
+@"global_var_403c" = global i32 0
+@"global_var_4044" = global i32 0
+@"global_var_403d" = global i32 0
+@"global_var_4040" = global i32 0
+@"global_var_4048" = global i32 0
+@"global_var_4041" = global i32 0
+define i32 @"function_1030"(i8* %"format", ...)
+{
+label_7894555535551812462:
+  %"0" = call i32 (i8*, ...) @"printf"(i8* %"format")
+  ret i32 %"0"
+}
+
+define i32 @"function_1040"(i8* %"format", ...)
+{
+label_5180382869028739569:
+  %"0" = call i32 (i8*, ...) @"scanf"(i8* %"format")
+  ret i32 %"0"
+}
+
+define void @"function_1050"(i64* %"d")
+{
+label_801773549867341501:
+  call void @"__cxa_finalize"(i64* %"d")
+  ret void
+}
+
+define i64 @"deregister_tm_clones"()
+{
+label_7339012361683696073:
+  ret i64 ptrtoint (i64* @global_var_4038 to i64)
+}
+
+define i64 @"register_tm_clones"()
+{
+label_3052547787423030782:
+  ret i64 0
+}
+
+define i64 @"__do_global_dtors_aux"()
+{
+label_4352124958894978688:
+  %"0" = alloca i64, i32 1
+  %"1" = load i64, i64* %"0"
+  %"2" = load i8, i8* bitcast (i64* @global_var_4038 to i8*)
+  %"3" = icmp eq i8 %"2", 0
+  %"4" = icmp eq i1 %"3", 0
+  br i1 %"4", label %"label_5104483847476132518", label %"label_3498628788769888790"
+label_5104483847476132518:
+  %"5" = load i64, i64* @"global_var_3ff8"
+  %"6" = icmp eq i64 %"5", 0
+  br i1 %"6", label %"label_9198046405570724111", label %"label_2258298224491936951"
+label_3498628788769888790:
+  ret i64 %"1"
+label_9198046405570724111:
+  %"7" = load i64, i64* inttoptr (i64 16432 to i64*)
+  %"8" = inttoptr i64 %"7" to i64*
+  call void @"__cxa_finalize"(i64* %"8")
+  br label %"label_2258298224491936951"
+label_2258298224491936951:
+  %"9" = call i64 @"deregister_tm_clones"()
+  store i8 1, i8* bitcast (i64* @global_var_4038 to i8*)
+  ret i64 %"9"
+}
+
+define i64 @"frame_dummy"()
+{
+label_7649886898824729958:
+  %"0" = call i64 @"register_tm_clones"()
+  ret i64 %"0"
+}
+
+define i64 @"main"(i64 %"argc", i8** %"argv")
+{
+label_360181219452501553:
+  %"stack_var_-24" = alloca i64, i32 1
+  %"stack_var_-16" = alloca i64, i32 1
+  %"0" = call i32 (i8*, ...) @"printf"(i8* getelementptr inbounds ([38 x i8], [38 x i8]* @global_var_2004, i64 0, i64 0))
+  %"1" = call i32 (i8*, ...) @"scanf"(i8* getelementptr inbounds ([3 x i8], [3 x i8]* @global_var_202a, i64 0, i64 0), i64* %"stack_var_-16")
+  %"2" = load i64, i64* %"stack_var_-16"
+  %"3" = mul i64 %"2", 4294967296
+  %"sext12" = add i64 %"3", 18446744069414584320
+  %"4" = ashr i64 %"sext12", 32
+  store i64 %"4", i64* %"stack_var_-16"
+  %"5" = trunc i64 %"2" to i32
+  %"6" = icmp eq i32 %"5", 0
+  %"7" = icmp eq i1 %"6", 0
+  %"8" = icmp eq i1 %"7", 0
+  %"9" = icmp eq i1 %"8", 0
+  br i1 %"9", label %"label_2704461690246287670", label %"label_1946678994219108647"
+label_1946678994219108647:
+  %"10" = call i32 (i8*, ...) @"printf"(i8* getelementptr inbounds ([22 x i8], [22 x i8]* @global_var_202d, i64 0, i64 0))
+  %"11" = call i32 (i8*, ...) @"scanf"(i8* getelementptr inbounds ([5 x i8], [5 x i8]* @global_var_2043, i64 0, i64 0), i64* %"stack_var_-24")
+  %"12" = load i64, i64* %"stack_var_-24"
+  %"13" = add i64 %"12", 18446744073709551615
+  %"14" = udiv i64 %"13", 3
+  %"15" = mul i64 %"14", 3
+  %"16" = add i64 %"14", 1
+  %"17" = mul i64 %"15", %"16"
+  %"18" = udiv i64 %"17", 2
+  %"19" = udiv i64 %"13", 5
+  %"20" = mul i64 %"19", 5
+  %"21" = add i64 %"19", 1
+  %"22" = mul i64 %"20", %"21"
+  %"23" = udiv i64 %"22", 2
+  %"24" = add i64 %"18", %"23"
+  %"25" = udiv i64 %"13", 15
+  %"26" = mul i64 %"25", 15
+  %"27" = add i64 %"25", 1
+  %"28" = mul i64 %"26", %"27"
+  %"29" = udiv i64 %"28", 2
+  %"30" = sub i64 %"24", %"29"
+  %"31" = call i32 (i8*, ...) @"printf"(i8* getelementptr inbounds ([6 x i8], [6 x i8]* @global_var_2048, i64 0, i64 0), i64 %"30")
+  %"32" = load i64, i64* %"stack_var_-16"
+  %"33" = mul i64 %"32", 4294967296
+  %"sext1" = add i64 %"33", 18446744069414584320
+  %"34" = ashr i64 %"sext1", 32
+  store i64 %"34", i64* %"stack_var_-16"
+  %"35" = trunc i64 %"32" to i32
+  %"36" = icmp eq i32 %"35", 0
+  %"37" = icmp eq i1 %"36", 0
+  %"38" = icmp eq i1 %"37", 0
+  %"39" = icmp eq i1 %"38", 0
+  br i1 %"39", label %"label_2704461690246287670", label %"label_1946678994219108647"
+label_2704461690246287670:
+  ret i64 0
+}
+
+declare i32 @"__libc_start_main"(i64 %"0", i32 %"1", i8** %"2", void ()* %"3", void ()* %"4", void ()* %"5")
+
+declare void @"__gmon_start__"()
+
+declare void @"__cxa_finalize"(i64* %"0")
+
+declare i32 @"printf"(i8* %"0", ...)
+
+declare i32 @"scanf"(i8* %"0", ...)
+
+declare i64 @"__asm_hlt"()
+
